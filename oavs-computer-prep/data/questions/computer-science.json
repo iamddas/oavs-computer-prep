@@ -1,0 +1,4852 @@
+[
+ {
+  "id": "CS001",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Computer organization",
+  "subtopic": "",
+  "question": "Which bus carries the location of the memory word to be accessed?",
+  "options": [
+   "Data bus",
+   "Address bus",
+   "Power bus",
+   "Control bus"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The CPU places the location on the address bus.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS002",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Computer architecture",
+  "subtopic": "",
+  "question": "In the von Neumann architecture, instructions and data are stored in:",
+  "options": [
+   "Separate memories with separate buses",
+   "The same memory",
+   "CPU registers only",
+   "Secondary storage only"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The stored-program concept uses one memory for both; Harvard architecture separates them.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS003",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Functional units",
+  "subtopic": "",
+  "question": "Which is NOT one of the classical functional units of a computer?",
+  "options": [
+   "Memory unit",
+   "Input unit",
+   "Compiler",
+   "Control unit"
+  ],
+  "correctAnswer": 2,
+  "explanation": "A compiler is system software, not a hardware unit.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS004",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "CPU organization",
+  "subtopic": "",
+  "question": "The CPU consists primarily of:",
+  "options": [
+   "Registers, cache and printer",
+   "ALU, RAM and hard disk",
+   "Control unit, ROM and monitor",
+   "ALU, control unit and registers"
+  ],
+  "correctAnswer": 3,
+  "explanation": "These three form the processor.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS005",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "ALU",
+  "subtopic": "",
+  "question": "Which operation is performed by the ALU?",
+  "options": [
+   "Scheduling processes",
+   "Logical AND of two operands",
+   "Storing files permanently",
+   "Decoding the instruction opcode"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The ALU does arithmetic and logic; decoding is done by the control unit.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS006",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Control unit",
+  "subtopic": "",
+  "question": "A microprogrammed control unit stores control signals in:",
+  "options": [
+   "Control memory",
+   "Cache memory",
+   "Accumulator",
+   "Main memory"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Microinstructions are kept in control memory.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS007",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Registers",
+  "subtopic": "",
+  "question": "Which register holds the address of the next instruction to be fetched?",
+  "options": [
+   "Program Counter",
+   "Memory Data Register",
+   "Instruction Register",
+   "Accumulator"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The PC points to the next instruction.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS008",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Instruction cycles",
+  "subtopic": "",
+  "question": "During the fetch cycle, the instruction read from memory is finally placed in the:",
+  "options": [
+   "Status Register",
+   "Instruction Register",
+   "Program Counter",
+   "Stack Pointer"
+  ],
+  "correctAnswer": 1,
+  "explanation": "MAR ← PC, memory read into MDR, then IR ← MDR.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS009",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Addressing modes",
+  "subtopic": "",
+  "question": "In which addressing mode is the operand part of the instruction itself?",
+  "options": [
+   "Immediate",
+   "Direct",
+   "Indirect",
+   "Register indirect"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Immediate mode carries the value in the instruction.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS010",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Addressing modes",
+  "subtopic": "",
+  "question": "In indirect addressing, the address field of the instruction contains:",
+  "options": [
+   "The address of the location that holds the operand’s address",
+   "The operand’s address",
+   "A register number holding the operand",
+   "The operand itself"
+  ],
+  "correctAnswer": 0,
+  "explanation": "One extra memory reference is needed to obtain the effective address.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS011",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Instruction sets",
+  "subtopic": "",
+  "question": "Which is typical of a RISC processor?",
+  "options": [
+   "Arithmetic directly on memory operands",
+   "Heavy reliance on microcode",
+   "Fixed-length instructions with load/store memory access",
+   "Very large number of complex addressing modes"
+  ],
+  "correctAnswer": 2,
+  "explanation": "RISC keeps instructions simple and uniform; only load/store touch memory.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS012",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Pipelining",
+  "subtopic": "",
+  "question": "A branch instruction that disrupts the instruction pipeline causes which hazard?",
+  "options": [
+   "Data hazard",
+   "Control hazard",
+   "Structural hazard",
+   "Parity hazard"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Branches change the flow of control.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS013",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Cache memory",
+  "subtopic": "",
+  "question": "The tendency to access locations near recently accessed ones is called:",
+  "options": [
+   "Temporal locality",
+   "Spatial locality",
+   "Memory interleaving",
+   "Sequential consistency"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Temporal locality is reuse of the same location; spatial is nearby locations.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS014",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Cache memory",
+  "subtopic": "",
+  "question": "In a direct-mapped cache, each main-memory block can be placed in:",
+  "options": [
+   "Any cache line",
+   "Any line of one of two sets",
+   "Two fixed lines",
+   "Exactly one cache line"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Line = block number mod number of lines.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS015",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Primary and secondary memory",
+  "subtopic": "",
+  "question": "Which memory is volatile?",
+  "options": [
+   "Flash memory",
+   "SRAM",
+   "EEPROM",
+   "Magnetic disk"
+  ],
+  "correctAnswer": 1,
+  "explanation": "SRAM loses contents without power.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS016",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Memory organization",
+  "subtopic": "",
+  "question": "How many address lines are needed to address 64 K memory locations?",
+  "options": [
+   "14",
+   "64",
+   "16",
+   "15"
+  ],
+  "correctAnswer": 2,
+  "explanation": "2^16 = 65,536 = 64 K.",
+  "difficulty": "Easy",
+  "questionType": "Numerical",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS017",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Input/output organization",
+  "subtopic": "",
+  "question": "In memory-mapped I/O:",
+  "options": [
+   "Devices cannot raise interrupts",
+   "I/O uses a separate address space with IN/OUT instructions",
+   "Memory is located inside the device",
+   "I/O registers share the memory address space"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Ordinary load/store instructions then reach devices.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS018",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Interrupts",
+  "subtopic": "",
+  "question": "Which interrupt cannot be disabled by the processor?",
+  "options": [
+   "Masked vectored interrupt",
+   "Maskable interrupt",
+   "Software-enabled timer mask",
+   "Non-maskable interrupt"
+  ],
+  "correctAnswer": 3,
+  "explanation": "NMI is used for critical events.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS019",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "DMA",
+  "subtopic": "",
+  "question": "The main advantage of DMA is that it:",
+  "options": [
+   "Transfers blocks between device and memory without the CPU moving each word",
+   "Removes the need for a bus",
+   "Compresses data during transfer",
+   "Increases the CPU clock rate"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The CPU only sets up the transfer and handles completion.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS020",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Computer arithmetic",
+  "subtopic": "",
+  "question": "Booth’s algorithm is used for:",
+  "options": [
+   "Multiplication of signed binary numbers",
+   "Sorting binary numbers",
+   "Floating-point rounding only",
+   "Converting BCD to ASCII"
+  ],
+  "correctAnswer": 0,
+  "explanation": "It handles two’s-complement multiplication efficiently.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS021",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Number representation",
+  "subtopic": "",
+  "question": "The range of an 8-bit two’s-complement integer is:",
+  "options": [
+   "−128 to 128",
+   "0 to 255",
+   "−128 to 127",
+   "−127 to 127"
+  ],
+  "correctAnswer": 2,
+  "explanation": "−2^7 to 2^7 − 1.",
+  "difficulty": "Easy",
+  "questionType": "Numerical",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS022",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Number representation",
+  "subtopic": "",
+  "question": "In IEEE 754 single precision, the number of exponent bits is:",
+  "options": [
+   "11",
+   "23",
+   "8",
+   "7"
+  ],
+  "correctAnswer": 2,
+  "explanation": "1 sign, 8 exponent, 23 fraction bits.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS023",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Introduction to operating systems",
+  "subtopic": "",
+  "question": "The core part of the operating system that stays resident in memory is the:",
+  "options": [
+   "Text editor",
+   "Kernel",
+   "Compiler",
+   "Shell"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The kernel manages hardware and resources.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS024",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Types of operating systems",
+  "subtopic": "",
+  "question": "An airbag control system needs which type of OS?",
+  "options": [
+   "Hard real-time",
+   "Distributed",
+   "Batch",
+   "Time-sharing"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Deadlines must never be missed.",
+  "difficulty": "Easy",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS025",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Process management",
+  "subtopic": "",
+  "question": "Which data structure does the OS use to keep information about a process?",
+  "options": [
+   "Process Control Block",
+   "File Allocation Table",
+   "Interrupt vector",
+   "Page cache"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The PCB holds state, PC, registers and more.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS026",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Process management",
+  "subtopic": "",
+  "question": "A running process that requests I/O moves to which state?",
+  "options": [
+   "Waiting (blocked)",
+   "Ready",
+   "New",
+   "Terminated"
+  ],
+  "correctAnswer": 0,
+  "explanation": "It waits until the I/O completes.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS027",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Threads",
+  "subtopic": "",
+  "question": "Threads of the same process share:",
+  "options": [
+   "Stack",
+   "Program counter",
+   "Code, data and open files",
+   "Register set"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Each thread has its own stack, PC and registers.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS028",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "CPU scheduling",
+  "subtopic": "",
+  "question": "Which scheduling algorithm can suffer from the convoy effect?",
+  "options": [
+   "Multilevel feedback queue",
+   "Shortest Remaining Time First",
+   "Round Robin",
+   "First-Come First-Served"
+  ],
+  "correctAnswer": 3,
+  "explanation": "One long job delays all the short jobs behind it.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS029",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "CPU scheduling",
+  "subtopic": "",
+  "question": "Ageing is a technique used to prevent:",
+  "options": [
+   "Thrashing",
+   "Deadlock",
+   "Starvation",
+   "Fragmentation"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Priority of waiting processes is gradually raised.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS030",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Process synchronization",
+  "subtopic": "",
+  "question": "Which is NOT a requirement of a solution to the critical-section problem?",
+  "options": [
+   "Bounded waiting",
+   "Mutual exclusion",
+   "Preemption of the lock holder",
+   "Progress"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The three requirements are mutual exclusion, progress and bounded waiting.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS031",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Semaphores",
+  "subtopic": "",
+  "question": "A counting semaphore is initialised to 5. After 8 wait (P) and 2 signal (V) operations, its value in the classical negative-count implementation is:",
+  "options": [
+   "−1",
+   "0",
+   "−6",
+   "1"
+  ],
+  "correctAnswer": 0,
+  "explanation": "5 − 8 + 2 = −1, meaning one process is blocked.",
+  "difficulty": "Medium",
+  "questionType": "Numerical",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS032",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Deadlocks",
+  "subtopic": "",
+  "question": "Which is NOT one of the four necessary conditions for deadlock?",
+  "options": [
+   "Preemption",
+   "Mutual exclusion",
+   "Circular wait",
+   "Hold and wait"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The condition is NO preemption.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS033",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Banker’s algorithm",
+  "subtopic": "",
+  "question": "The Banker’s algorithm is used for deadlock:",
+  "options": [
+   "Detection only",
+   "Avoidance",
+   "Recovery",
+   "Ignoring"
+  ],
+  "correctAnswer": 1,
+  "explanation": "It grants requests only if the state stays safe.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS034",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Banker’s algorithm",
+  "subtopic": "",
+  "question": "A system has 12 identical units. Three processes hold 5, 2 and 2 and may need at most 10, 4 and 9. The state is:",
+  "options": [
+   "Unsafe",
+   "Safe",
+   "Deadlocked already",
+   "Impossible to classify"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Free = 3. P2 (needs 2) finishes, free = 5; P1 needs 5 and finishes, free = 10; P3 needs 7 and finishes. So a safe sequence exists.",
+  "difficulty": "Hard",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS035",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Memory management",
+  "subtopic": "",
+  "question": "External fragmentation is a typical problem of:",
+  "options": [
+   "Fixed-size page frames",
+   "Register allocation",
+   "Variable-size contiguous allocation",
+   "Pure paging"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Free memory gets split into small non-contiguous holes.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS036",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Paging",
+  "subtopic": "",
+  "question": "The Translation Lookaside Buffer (TLB) is used to:",
+  "options": [
+   "Hold the ready queue",
+   "Schedule disk requests",
+   "Speed up logical-to-physical address translation",
+   "Store dirty pages on disk"
+  ],
+  "correctAnswer": 2,
+  "explanation": "It caches recent page-table entries.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS037",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Segmentation",
+  "subtopic": "",
+  "question": "Segmentation divides a program into:",
+  "options": [
+   "Fixed disk sectors",
+   "Variable-sized logical units",
+   "Cache lines",
+   "Equal-sized frames"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Segments match code, stack, data and so on.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS038",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Virtual memory",
+  "subtopic": "",
+  "question": "Thrashing occurs when:",
+  "options": [
+   "Too few processes are admitted",
+   "The disk is defragmented",
+   "Processes spend more time paging than executing",
+   "The CPU cache is full"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Working sets do not fit in memory.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS039",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Page replacement",
+  "subtopic": "",
+  "question": "Belady’s anomaly can occur with which page-replacement policy?",
+  "options": [
+   "LRU",
+   "No policy",
+   "FIFO",
+   "Optimal"
+  ],
+  "correctAnswer": 2,
+  "explanation": "FIFO is not a stack algorithm.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS040",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "File systems",
+  "subtopic": "",
+  "question": "In Unix file systems, which of these is NOT stored in the inode?",
+  "options": [
+   "Owner ID",
+   "File size",
+   "File name",
+   "Data block pointers"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Names are stored in directory entries.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS041",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Disk scheduling",
+  "subtopic": "",
+  "question": "Which disk scheduling algorithm is also known as the elevator algorithm?",
+  "options": [
+   "SCAN",
+   "SSTF",
+   "FCFS",
+   "Random"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The head sweeps one way and then reverses.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS042",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Device management",
+  "subtopic": "",
+  "question": "Spooling is mainly used to:",
+  "options": [
+   "Increase RAM size",
+   "Encrypt files",
+   "Queue output for a slow device such as a printer",
+   "Compile programs faster"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Jobs are buffered on disk until the device is ready.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS043",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Protection and security",
+  "subtopic": "",
+  "question": "Which attack program disguises itself as useful software?",
+  "options": [
+   "Trojan horse",
+   "Logic gate",
+   "Worm",
+   "Daemon"
+  ],
+  "correctAnswer": 0,
+  "explanation": "A Trojan relies on the user running it.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS044",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Linux fundamentals",
+  "subtopic": "",
+  "question": "Which Linux command changes file permissions?",
+  "options": [
+   "pwd",
+   "grep",
+   "chmod",
+   "chown"
+  ],
+  "correctAnswer": 2,
+  "explanation": "chown changes ownership; chmod changes permissions.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS045",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Linux fundamentals",
+  "subtopic": "",
+  "question": "The permission chmod 754 gives the group:",
+  "options": [
+   "Read only",
+   "Write and execute",
+   "Read, write and execute",
+   "Read and execute"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Group digit 5 = 4 (r) + 1 (x).",
+  "difficulty": "Medium",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS046",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Arrays",
+  "subtopic": "",
+  "question": "For a 1-D array with base address 1000 and element size 4 bytes, the address of A[10] (0-based) is:",
+  "options": [
+   "1036",
+   "1044",
+   "1010",
+   "1040"
+  ],
+  "correctAnswer": 3,
+  "explanation": "1000 + 10 × 4.",
+  "difficulty": "Easy",
+  "questionType": "Numerical",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS047",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Strings",
+  "subtopic": "",
+  "question": "In C, the string \"OAVS\" occupies how many bytes?",
+  "options": [
+   "3",
+   "8",
+   "4",
+   "5"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Four characters plus the terminating \\0.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS048",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Linked lists",
+  "subtopic": "",
+  "question": "Time to insert a node at the head of a singly linked list is:",
+  "options": [
+   "O(1)",
+   "O(log n)",
+   "O(n)",
+   "O(n²)"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Only two pointer updates are needed.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS049",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Linked lists",
+  "subtopic": "",
+  "question": "Deleting the last node of a singly linked list that keeps head and tail pointers takes:",
+  "options": [
+   "O(log n)",
+   "O(1)",
+   "O(n)",
+   "O(n log n)"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The predecessor of the tail must be found by traversal.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS050",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Stacks",
+  "subtopic": "",
+  "question": "Which structure is used to evaluate postfix expressions?",
+  "options": [
+   "Heap",
+   "Hash table",
+   "Stack",
+   "Queue"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Operands are pushed and popped in LIFO order.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS051",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Queues",
+  "subtopic": "",
+  "question": "Breadth-first search uses which data structure?",
+  "options": [
+   "Priority heap only",
+   "Stack",
+   "Queue",
+   "Set of trees"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Vertices are explored in FIFO order.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS052",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Trees",
+  "subtopic": "",
+  "question": "A tree with n nodes has how many edges?",
+  "options": [
+   "n − 1",
+   "n",
+   "2n",
+   "n + 1"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Every node except the root has one parent edge.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS053",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Binary trees",
+  "subtopic": "",
+  "question": "The maximum number of nodes in a binary tree of height h (root at height 0) is:",
+  "options": [
+   "2^(h+1) − 1",
+   "2^h",
+   "h² + 1",
+   "2^h − 1"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Sum of 2^i for i = 0..h.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS054",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Binary search trees",
+  "subtopic": "",
+  "question": "Which traversal of a BST visits keys in ascending order?",
+  "options": [
+   "Preorder",
+   "Postorder",
+   "Level order",
+   "Inorder"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Left subtree, node, right subtree.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS055",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "AVL trees",
+  "subtopic": "",
+  "question": "In an AVL tree, the balance factor of every node must be:",
+  "options": [
+   "−2 to +2",
+   "0 only",
+   "Any value",
+   "−1, 0 or +1"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Heights of subtrees differ by at most one.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS056",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Heaps",
+  "subtopic": "",
+  "question": "In a max-heap stored in a 0-based array, the left child of index i is at:",
+  "options": [
+   "i/2",
+   "2i + 2",
+   "2i",
+   "2i + 1"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Right child is 2i + 2.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS057",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Graphs",
+  "subtopic": "",
+  "question": "An adjacency matrix for a graph with V vertices needs space:",
+  "options": [
+   "O(V)",
+   "O(V + E)",
+   "O(E)",
+   "O(V²)"
+  ],
+  "correctAnswer": 3,
+  "explanation": "One cell per vertex pair.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS058",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Hashing",
+  "subtopic": "",
+  "question": "Resolving collisions by keeping a linked list per slot is called:",
+  "options": [
+   "Linear probing",
+   "Double hashing",
+   "Quadratic probing",
+   "Separate chaining"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The other three are open addressing.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS059",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Recursion",
+  "subtopic": "",
+  "question": "A recursive function without a base case will most likely cause:",
+  "options": [
+   "A deadlock",
+   "Heap sorting",
+   "Stack overflow",
+   "Compilation success with no run"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Each call adds a stack frame indefinitely.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS060",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Time and space complexity",
+  "subtopic": "",
+  "question": "The time complexity of the loop for(i=1;i<n;i*=2) is:",
+  "options": [
+   "O(√n)",
+   "O(n log n)",
+   "O(log n)",
+   "O(n)"
+  ],
+  "correctAnswer": 2,
+  "explanation": "i doubles each time.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS061",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Sorting",
+  "subtopic": "",
+  "question": "Which sorting algorithm is stable in its standard form?",
+  "options": [
+   "Merge sort",
+   "Selection sort",
+   "Heap sort",
+   "Quick sort"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Merge sort keeps equal keys in order.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS062",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Searching",
+  "subtopic": "",
+  "question": "Binary search requires the data to be:",
+  "options": [
+   "Stored in a queue",
+   "Sorted with random access",
+   "Unsorted",
+   "Stored in a stack"
+  ],
+  "correctAnswer": 1,
+  "explanation": "It halves a sorted range.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS063",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Algorithm fundamentals",
+  "subtopic": "",
+  "question": "Which is NOT a necessary property of an algorithm?",
+  "options": [
+   "Produces output",
+   "Finiteness",
+   "Definiteness",
+   "It must be written in a programming language"
+  ],
+  "correctAnswer": 3,
+  "explanation": "An algorithm is language independent.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS064",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Asymptotic notation",
+  "subtopic": "",
+  "question": "Θ(g(n)) denotes:",
+  "options": [
+   "A tight (upper and lower) bound",
+   "Only an upper bound",
+   "Only a lower bound",
+   "Average case only"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Big-Theta bounds from both sides.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS065",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Big O",
+  "subtopic": "",
+  "question": "3n² + 10n log n + 50 is:",
+  "options": [
+   "O(log n)",
+   "O(n²)",
+   "O(n log n)",
+   "O(n)"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The highest-order term dominates.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS066",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Searching algorithms",
+  "subtopic": "",
+  "question": "Worst-case comparisons of linear search in n elements:",
+  "options": [
+   "log n",
+   "n²",
+   "n/2",
+   "n"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The key may be last or absent.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS067",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Sorting algorithms",
+  "subtopic": "",
+  "question": "Worst-case time complexity of quick sort is:",
+  "options": [
+   "O(n log n)",
+   "O(log n)",
+   "O(n²)",
+   "O(n)"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Occurs with very unbalanced partitions.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS068",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Sorting algorithms",
+  "subtopic": "",
+  "question": "Which sort is best suited to an almost sorted small array?",
+  "options": [
+   "Insertion sort",
+   "Selection sort",
+   "Heap sort",
+   "Counting sort on arbitrary keys"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Insertion sort runs in nearly linear time then.",
+  "difficulty": "Medium",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS069",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Divide and conquer",
+  "subtopic": "",
+  "question": "The recurrence of merge sort is:",
+  "options": [
+   "T(n) = 2T(n/2) + O(n)",
+   "T(n) = T(n−1) + O(1)",
+   "T(n) = T(n/2) + O(1)",
+   "T(n) = 2T(n−1) + 1"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Two halves plus a linear merge.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS070",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Greedy algorithms",
+  "subtopic": "",
+  "question": "Which problem is solved optimally by a greedy method?",
+  "options": [
+   "Subset sum",
+   "Fractional knapsack",
+   "Travelling salesman",
+   "0/1 knapsack"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Taking the best value/weight ratio first is optimal when fractions are allowed.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS071",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Dynamic programming",
+  "subtopic": "",
+  "question": "Dynamic programming is applicable when a problem has:",
+  "options": [
+   "Overlapping subproblems and optimal substructure",
+   "No subproblems",
+   "Random input only",
+   "Only independent subproblems"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Solutions of subproblems are stored and reused.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS072",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Backtracking",
+  "subtopic": "",
+  "question": "The N-Queens problem is typically solved using:",
+  "options": [
+   "Backtracking",
+   "Hashing",
+   "Binary search",
+   "Greedy choice"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Partial placements are abandoned when they conflict.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS073",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Graph traversal",
+  "subtopic": "",
+  "question": "Depth-first search of a graph with adjacency lists runs in:",
+  "options": [
+   "O(E²)",
+   "O(log V)",
+   "O(V + E)",
+   "O(V²E)"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Each vertex and edge is handled a constant number of times.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS074",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Shortest path",
+  "subtopic": "",
+  "question": "Dijkstra’s algorithm may give wrong results when the graph has:",
+  "options": [
+   "Zero-weight edges",
+   "Cycles",
+   "Negative edge weights",
+   "Undirected edges"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Its greedy finalisation assumes non-negative weights.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS075",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Minimum spanning tree",
+  "subtopic": "",
+  "question": "An MST of a connected graph with 10 vertices has how many edges?",
+  "options": [
+   "10",
+   "8",
+   "9",
+   "45"
+  ],
+  "correctAnswer": 2,
+  "explanation": "V − 1 edges.",
+  "difficulty": "Easy",
+  "questionType": "Numerical",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS076",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Database fundamentals",
+  "subtopic": "",
+  "question": "A collection of logically related data managed by a DBMS is called a:",
+  "options": [
+   "Compiler",
+   "Database",
+   "Protocol",
+   "Spreadsheet macro"
+  ],
+  "correctAnswer": 1,
+  "explanation": "That is the definition of a database.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS077",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "DBMS architecture",
+  "subtopic": "",
+  "question": "The three-schema architecture consists of:",
+  "options": [
+   "External, conceptual and internal levels",
+   "Client, server and network levels",
+   "Input, process and output levels",
+   "Table, row and column levels"
+  ],
+  "correctAnswer": 0,
+  "explanation": "It supports data independence.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS078",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "ER diagrams",
+  "subtopic": "",
+  "question": "In an ER diagram a rectangle represents:",
+  "options": [
+   "Attribute",
+   "Entity set",
+   "Multivalued attribute",
+   "Relationship set"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Diamonds are relationships and ellipses are attributes.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS079",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Relational model",
+  "subtopic": "",
+  "question": "The number of attributes of a relation is its:",
+  "options": [
+   "Tuple",
+   "Degree",
+   "Domain",
+   "Cardinality"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Cardinality is the number of tuples.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS080",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Keys",
+  "subtopic": "",
+  "question": "A minimal super key is called a:",
+  "options": [
+   "Candidate key",
+   "Alternate table",
+   "Foreign key",
+   "Composite attribute"
+  ],
+  "correctAnswer": 0,
+  "explanation": "No proper subset of it is a super key.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS081",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Keys",
+  "subtopic": "",
+  "question": "A foreign key is used to enforce:",
+  "options": [
+   "Query optimisation",
+   "Referential integrity",
+   "Backup scheduling",
+   "Entity encryption"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Its values must match a referenced key or be NULL.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS082",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Relational algebra",
+  "subtopic": "",
+  "question": "Which relational algebra operator selects rows satisfying a condition?",
+  "options": [
+   "σ (selection)",
+   "ρ (rename)",
+   "π (projection)",
+   "⋈ (join)"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Projection picks columns.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS083",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "SQL",
+  "subtopic": "",
+  "question": "Which clause filters groups produced by GROUP BY?",
+  "options": [
+   "ORDER BY",
+   "DISTINCT",
+   "HAVING",
+   "WHERE"
+  ],
+  "correctAnswer": 2,
+  "explanation": "WHERE filters rows before grouping.",
+  "difficulty": "Easy",
+  "questionType": "SQL",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS084",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "SQL",
+  "subtopic": "",
+  "question": "Table T(x) holds 10, NULL, 20. In standard SQL, SELECT COUNT(*), COUNT(x), AVG(x) FROM T returns:",
+  "options": [
+   "3, 2, 10",
+   "3, 2, 15",
+   "2, 2, 15",
+   "3, 3, 10"
+  ],
+  "correctAnswer": 1,
+  "explanation": "COUNT(*) counts rows; COUNT(x) and AVG(x) ignore NULL.",
+  "difficulty": "Hard",
+  "questionType": "SQL",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS085",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "SQL",
+  "subtopic": "",
+  "question": "Which condition correctly finds rows where column phone has no value (standard SQL)?",
+  "options": [
+   "phone = \"\"",
+   "phone IS NULL",
+   "phone == NULL",
+   "phone = NULL"
+  ],
+  "correctAnswer": 1,
+  "explanation": "NULL comparisons with = yield unknown.",
+  "difficulty": "Easy",
+  "questionType": "SQL",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS086",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "SQL",
+  "subtopic": "",
+  "question": "Which pattern matches names that start with \"A\" using LIKE?",
+  "options": [
+   "'_A'",
+   "'A_'",
+   "'A%'",
+   "'%A'"
+  ],
+  "correctAnswer": 2,
+  "explanation": "% matches any sequence of characters.",
+  "difficulty": "Easy",
+  "questionType": "SQL",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS087",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "DDL",
+  "subtopic": "",
+  "question": "Which is a DDL command?",
+  "options": [
+   "INSERT",
+   "UPDATE",
+   "ALTER",
+   "SELECT"
+  ],
+  "correctAnswer": 2,
+  "explanation": "DDL changes schema.",
+  "difficulty": "Easy",
+  "questionType": "SQL",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS088",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "DML",
+  "subtopic": "",
+  "question": "Which command modifies existing rows?",
+  "options": [
+   "UPDATE",
+   "GRANT",
+   "CREATE",
+   "ALTER"
+  ],
+  "correctAnswer": 0,
+  "explanation": "UPDATE is DML.",
+  "difficulty": "Easy",
+  "questionType": "SQL",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS089",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "DCL",
+  "subtopic": "",
+  "question": "Which pair belongs to DCL?",
+  "options": [
+   "CREATE and DROP",
+   "COMMIT and ROLLBACK",
+   "GRANT and REVOKE",
+   "INSERT and DELETE"
+  ],
+  "correctAnswer": 2,
+  "explanation": "DCL controls privileges.",
+  "difficulty": "Easy",
+  "questionType": "SQL",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS090",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "TCL",
+  "subtopic": "",
+  "question": "Which command makes a transaction’s changes permanent?",
+  "options": [
+   "COMMIT",
+   "SAVEPOINT",
+   "ROLLBACK",
+   "REVOKE"
+  ],
+  "correctAnswer": 0,
+  "explanation": "COMMIT ends the transaction successfully.",
+  "difficulty": "Easy",
+  "questionType": "SQL",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS091",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Joins",
+  "subtopic": "",
+  "question": "Which join returns all rows of the left table even without a match?",
+  "options": [
+   "CROSS JOIN",
+   "INNER JOIN",
+   "LEFT OUTER JOIN",
+   "Natural inner join"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Unmatched right columns are NULL.",
+  "difficulty": "Easy",
+  "questionType": "SQL",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS092",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Joins",
+  "subtopic": "",
+  "question": "A CROSS JOIN of tables with 4 and 6 rows returns how many rows?",
+  "options": [
+   "4",
+   "24",
+   "6",
+   "10"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Cartesian product: 4 × 6.",
+  "difficulty": "Easy",
+  "questionType": "SQL",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS093",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Subqueries",
+  "subtopic": "",
+  "question": "A subquery that refers to a column of the outer query is called:",
+  "options": [
+   "Materialised query",
+   "Recursive view",
+   "Scalar table",
+   "Correlated subquery"
+  ],
+  "correctAnswer": 3,
+  "explanation": "It is evaluated in the context of each outer row.",
+  "difficulty": "Medium",
+  "questionType": "SQL",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS094",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Views",
+  "subtopic": "",
+  "question": "An ordinary (non-materialised) view is:",
+  "options": [
+   "A virtual table defined by a query",
+   "A physical copy of a table",
+   "A backup file",
+   "An index structure"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Only its definition is stored.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS095",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Indexing",
+  "subtopic": "",
+  "question": "Which index structure is most commonly used for range queries in relational databases?",
+  "options": [
+   "Bitmap of one row",
+   "Hash index",
+   "B+ tree",
+   "Stack"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Linked leaf nodes support range scans.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS096",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Normalization",
+  "subtopic": "",
+  "question": "A relation is in 1NF if:",
+  "options": [
+   "All attribute values are atomic",
+   "It has no multivalued dependency",
+   "Every determinant is a candidate key",
+   "It has no transitive dependency"
+  ],
+  "correctAnswer": 0,
+  "explanation": "1NF forbids repeating groups.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS097",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Normalization",
+  "subtopic": "",
+  "question": "2NF removes:",
+  "options": [
+   "Join dependency",
+   "Transitive dependency",
+   "Multivalued dependency",
+   "Partial dependency on a candidate key"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Non-prime attributes must depend on the whole key.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS098",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Normalization",
+  "subtopic": "",
+  "question": "BCNF requires that for every non-trivial FD X → Y:",
+  "options": [
+   "X is a super key",
+   "X is a single attribute",
+   "Y is a super key",
+   "Y is a prime attribute"
+  ],
+  "correctAnswer": 0,
+  "explanation": "BCNF is stricter than 3NF.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS099",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Functional dependencies",
+  "subtopic": "",
+  "question": "For R(A,B,C,D) with A→B, B→C, C→D, the closure of {A} is:",
+  "options": [
+   "{A,B}",
+   "{A,B,C}",
+   "{A,B,C,D}",
+   "{A}"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Apply the dependencies transitively.",
+  "difficulty": "Medium",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS100",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Transactions",
+  "subtopic": "",
+  "question": "A schedule whose effect equals some serial schedule is:",
+  "options": [
+   "Recoverable only",
+   "Serializable",
+   "Cascading",
+   "Blocked"
+  ],
+  "correctAnswer": 1,
+  "explanation": "That is serializability.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS101",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "ACID properties",
+  "subtopic": "",
+  "question": "Which ACID property ensures all operations of a transaction happen or none do?",
+  "options": [
+   "Durability",
+   "Consistency",
+   "Atomicity",
+   "Isolation"
+  ],
+  "correctAnswer": 2,
+  "explanation": "All-or-nothing.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS102",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Concurrency control",
+  "subtopic": "",
+  "question": "Under two-phase locking, after a transaction releases any lock it:",
+  "options": [
+   "Can upgrade locks freely",
+   "Must commit immediately",
+   "Loses all data",
+   "Cannot acquire new locks"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Growing phase then shrinking phase.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS103",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Database recovery",
+  "subtopic": "",
+  "question": "Write-ahead logging requires that:",
+  "options": [
+   "Data is written before the log",
+   "Logs are kept only in RAM",
+   "The log record reaches stable storage before the data page",
+   "No checkpoints are taken"
+  ],
+  "correctAnswer": 2,
+  "explanation": "This makes undo and redo possible.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS104",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Network fundamentals",
+  "subtopic": "",
+  "question": "The amount of data that can be transferred per unit time over a link is its:",
+  "options": [
+   "Latency",
+   "Bandwidth (data rate)",
+   "Jitter",
+   "Attenuation"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Measured in bits per second.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS105",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Network topologies",
+  "subtopic": "",
+  "question": "In which topology does every node connect to a central device?",
+  "options": [
+   "Mesh",
+   "Bus",
+   "Ring",
+   "Star"
+  ],
+  "correctAnswer": 3,
+  "explanation": "A hub or switch is at the centre.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS106",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Network topologies",
+  "subtopic": "",
+  "question": "A full mesh of 6 nodes needs how many links?",
+  "options": [
+   "6",
+   "30",
+   "15",
+   "12"
+  ],
+  "correctAnswer": 2,
+  "explanation": "n(n−1)/2 = 15.",
+  "difficulty": "Medium",
+  "questionType": "Numerical",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS107",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "LAN, MAN and WAN",
+  "subtopic": "",
+  "question": "A network covering a single school building is a:",
+  "options": [
+   "WAN",
+   "PAN across cities",
+   "LAN",
+   "MAN"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Local area.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS108",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "OSI model",
+  "subtopic": "",
+  "question": "Which OSI layer is responsible for routing?",
+  "options": [
+   "Network",
+   "Transport",
+   "Session",
+   "Data link"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Layer 3 chooses paths.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS109",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "OSI model",
+  "subtopic": "",
+  "question": "Encryption and data format translation belong mainly to which OSI layer?",
+  "options": [
+   "Application",
+   "Session",
+   "Presentation",
+   "Physical"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Layer 6 handles representation.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS110",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "TCP/IP model",
+  "subtopic": "",
+  "question": "The protocol data unit of TCP is called a:",
+  "options": [
+   "Segment",
+   "Frame",
+   "Cell",
+   "Bit"
+  ],
+  "correctAnswer": 0,
+  "explanation": "IP has packets; data link has frames.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS111",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Transmission media",
+  "subtopic": "",
+  "question": "Which medium is immune to electromagnetic interference?",
+  "options": [
+   "Untwisted copper pair",
+   "UTP cable",
+   "Optical fibre",
+   "Coaxial cable"
+  ],
+  "correctAnswer": 2,
+  "explanation": "It carries light, not electricity.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS112",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Network devices",
+  "subtopic": "",
+  "question": "Which device operates primarily at the data link layer and forwards by MAC address?",
+  "options": [
+   "Hub",
+   "Repeater",
+   "Router",
+   "Switch"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Routers use IP addresses.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS113",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "IP addressing",
+  "subtopic": "",
+  "question": "Which is a private IPv4 address?",
+  "options": [
+   "172.16.5.4",
+   "172.32.5.4",
+   "192.169.1.1",
+   "11.0.0.1"
+  ],
+  "correctAnswer": 0,
+  "explanation": "RFC 1918: 10/8, 172.16/12, 192.168/16.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS114",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "IP addressing",
+  "subtopic": "",
+  "question": "The default subnet mask of a classful Class B network is:",
+  "options": [
+   "255.0.0.0",
+   "255.255.0.0",
+   "255.255.255.255",
+   "255.255.255.0"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Class B has a /16 default.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS115",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "IPv4 and IPv6",
+  "subtopic": "",
+  "question": "The length of an IPv6 address is:",
+  "options": [
+   "32 bits",
+   "48 bits",
+   "128 bits",
+   "64 bits"
+  ],
+  "correctAnswer": 2,
+  "explanation": "MAC addresses are 48 bits.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS116",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Routing",
+  "subtopic": "",
+  "question": "Which is a link-state routing protocol?",
+  "options": [
+   "RIP",
+   "OSPF",
+   "ARP",
+   "SMTP"
+  ],
+  "correctAnswer": 1,
+  "explanation": "RIP is distance vector.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS117",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Switching",
+  "subtopic": "",
+  "question": "The Internet primarily uses:",
+  "options": [
+   "Circuit switching",
+   "Time-slot reservation only",
+   "Packet switching",
+   "Message storage on tape"
+  ],
+  "correctAnswer": 2,
+  "explanation": "IP datagrams are routed independently.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS118",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "TCP and UDP",
+  "subtopic": "",
+  "question": "Which is true of UDP?",
+  "options": [
+   "It retransmits lost data",
+   "It is connectionless and does not guarantee delivery",
+   "It guarantees ordering",
+   "It performs a three-way handshake"
+  ],
+  "correctAnswer": 1,
+  "explanation": "UDP is minimal and unreliable.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS119",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "TCP and UDP",
+  "subtopic": "",
+  "question": "The TCP three-way handshake sequence is:",
+  "options": [
+   "SYN, ACK, FIN",
+   "FIN, ACK, SYN",
+   "SYN, SYN-ACK, ACK",
+   "ACK, SYN, FIN"
+  ],
+  "correctAnswer": 2,
+  "explanation": "It synchronises sequence numbers.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS120",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "HTTP and HTTPS",
+  "subtopic": "",
+  "question": "HTTPS uses which default port?",
+  "options": [
+   "443",
+   "25",
+   "80",
+   "53"
+  ],
+  "correctAnswer": 0,
+  "explanation": "80 is HTTP.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS121",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "DNS",
+  "subtopic": "",
+  "question": "DNS is used to:",
+  "options": [
+   "Assign MAC addresses",
+   "Encrypt e-mail",
+   "Compress web pages",
+   "Resolve domain names to IP addresses"
+  ],
+  "correctAnswer": 3,
+  "explanation": "It is the Internet’s naming system.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS122",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "DHCP",
+  "subtopic": "",
+  "question": "DHCP is responsible for:",
+  "options": [
+   "Automatically assigning IP configuration to hosts",
+   "Routing between autonomous systems",
+   "Transferring web pages",
+   "Sending e-mail"
+  ],
+  "correctAnswer": 0,
+  "explanation": "It leases addresses, masks, gateway and DNS.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS123",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "FTP",
+  "subtopic": "",
+  "question": "FTP traditionally uses which port for its control connection?",
+  "options": [
+   "23",
+   "110",
+   "22",
+   "21"
+  ],
+  "correctAnswer": 3,
+  "explanation": "22 is SSH, 23 Telnet, 110 POP3.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS124",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "SMTP",
+  "subtopic": "",
+  "question": "SMTP is used for:",
+  "options": [
+   "Browsing web pages",
+   "Reading mail from a local folder only",
+   "Name resolution",
+   "Sending e-mail"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Retrieval uses POP3 or IMAP.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS125",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Network security",
+  "subtopic": "",
+  "question": "A firewall primarily:",
+  "options": [
+   "Defragments disks",
+   "Increases bandwidth",
+   "Compiles code",
+   "Filters network traffic according to rules"
+  ],
+  "correctAnswer": 3,
+  "explanation": "It enforces an access policy.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS126",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Network security",
+  "subtopic": "",
+  "question": "In public-key cryptography, a message meant to be read only by Bob is encrypted with:",
+  "options": [
+   "Bob’s private key",
+   "Bob’s public key",
+   "Alice’s public key",
+   "Alice’s private key"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Only Bob’s private key can decrypt it.",
+  "difficulty": "Medium",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS127",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Number systems",
+  "subtopic": "",
+  "question": "The decimal value of binary 101101 is:",
+  "options": [
+   "53",
+   "41",
+   "43",
+   "45"
+  ],
+  "correctAnswer": 3,
+  "explanation": "32 + 8 + 4 + 1.",
+  "difficulty": "Easy",
+  "questionType": "Numerical",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS128",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Binary arithmetic",
+  "subtopic": "",
+  "question": "Binary 1011 + 0110 equals:",
+  "options": [
+   "1111",
+   "10011",
+   "11001",
+   "10001"
+  ],
+  "correctAnswer": 3,
+  "explanation": "11 + 6 = 17.",
+  "difficulty": "Easy",
+  "questionType": "Numerical",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS129",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Complements",
+  "subtopic": "",
+  "question": "The 1’s complement of 10110010 is:",
+  "options": [
+   "01001101",
+   "11001101",
+   "10110011",
+   "01001110"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Invert every bit.",
+  "difficulty": "Easy",
+  "questionType": "Numerical",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS130",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Boolean algebra",
+  "subtopic": "",
+  "question": "The Boolean expression A + A·B simplifies to:",
+  "options": [
+   "A",
+   "B",
+   "A + B",
+   "A·B"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Absorption law.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS131",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Boolean algebra",
+  "subtopic": "",
+  "question": "By De Morgan’s theorem, (A·B)′ equals:",
+  "options": [
+   "(A + B)′",
+   "A′·B′",
+   "A + B",
+   "A′ + B′"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Complement of AND is OR of complements.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS132",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Logic gates",
+  "subtopic": "",
+  "question": "Which gate gives output 1 only when its two inputs differ?",
+  "options": [
+   "NOR",
+   "AND",
+   "XOR",
+   "XNOR"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Exclusive OR.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS133",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Universal gates",
+  "subtopic": "",
+  "question": "Which pair are both universal gates?",
+  "options": [
+   "NAND and NOR",
+   "XOR and NOT",
+   "OR and NOT only",
+   "AND and OR"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Any Boolean function can be built from either NAND or NOR.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS134",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "K-map",
+  "subtopic": "",
+  "question": "A group of 8 adjacent 1s in a 4-variable K-map gives a term with how many literals?",
+  "options": [
+   "4",
+   "3",
+   "1",
+   "2"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Each doubling removes a variable: 4 − 3 = 1.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS135",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "SOP and POS",
+  "subtopic": "",
+  "question": "The canonical SOP form is a sum of:",
+  "options": [
+   "Maxterms",
+   "Product of sums",
+   "Minterms",
+   "Don’t-cares only"
+  ],
+  "correctAnswer": 2,
+  "explanation": "POS uses maxterms.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS136",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Combinational circuits",
+  "subtopic": "",
+  "question": "Which of these is a combinational circuit?",
+  "options": [
+   "Shift register",
+   "Flip-flop",
+   "Counter",
+   "Multiplexer"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Its output depends only on present inputs.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS137",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Adders",
+  "subtopic": "",
+  "question": "A full adder has how many inputs and outputs?",
+  "options": [
+   "2 inputs, 2 outputs",
+   "2 inputs, 1 output",
+   "3 inputs, 3 outputs",
+   "3 inputs, 2 outputs"
+  ],
+  "correctAnswer": 3,
+  "explanation": "A, B, Cin → Sum, Carry.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS138",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Subtractors",
+  "subtopic": "",
+  "question": "The borrow output of a half subtractor computing A − B is:",
+  "options": [
+   "A′·B",
+   "A·B",
+   "A ⊕ B",
+   "A·B′"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Borrow is needed only when A = 0 and B = 1.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS139",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Multiplexers",
+  "subtopic": "",
+  "question": "A 16-to-1 multiplexer needs how many select lines?",
+  "options": [
+   "8",
+   "16",
+   "4",
+   "2"
+  ],
+  "correctAnswer": 2,
+  "explanation": "2^4 = 16.",
+  "difficulty": "Easy",
+  "questionType": "Numerical",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS140",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Demultiplexers",
+  "subtopic": "",
+  "question": "A demultiplexer:",
+  "options": [
+   "Stores one bit",
+   "Adds two numbers",
+   "Selects one of many inputs",
+   "Routes one input to one of many outputs"
+  ],
+  "correctAnswer": 3,
+  "explanation": "It is the reverse of a multiplexer.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS141",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Encoders",
+  "subtopic": "",
+  "question": "A priority encoder resolves:",
+  "options": [
+   "Memory refresh",
+   "Carry propagation",
+   "Multiple active inputs by encoding the highest priority one",
+   "Clock skew"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Only the highest-priority input is encoded.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS142",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Decoders",
+  "subtopic": "",
+  "question": "A 3-to-8 decoder has how many outputs active at a time (when enabled)?",
+  "options": [
+   "1",
+   "3",
+   "8",
+   "4"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Exactly one output matches the input code.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS143",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Flip-flops",
+  "subtopic": "",
+  "question": "Which flip-flop toggles when both inputs are 1?",
+  "options": [
+   "SR",
+   "JK",
+   "D",
+   "Transparent latch"
+  ],
+  "correctAnswer": 1,
+  "explanation": "J = K = 1 gives Q(next) = Q′.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS144",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Registers",
+  "subtopic": "",
+  "question": "A 4-bit serial-in serial-out shift register needs how many clock pulses to load 4 bits?",
+  "options": [
+   "8",
+   "2",
+   "1",
+   "4"
+  ],
+  "correctAnswer": 3,
+  "explanation": "One bit per clock.",
+  "difficulty": "Easy",
+  "questionType": "Numerical",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS145",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Counters",
+  "subtopic": "",
+  "question": "The minimum number of flip-flops for a mod-10 counter is:",
+  "options": [
+   "4",
+   "10",
+   "5",
+   "3"
+  ],
+  "correctAnswer": 0,
+  "explanation": "2^3 = 8 < 10 ≤ 2^4.",
+  "difficulty": "Easy",
+  "questionType": "Numerical",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS146",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Sequential circuits",
+  "subtopic": "",
+  "question": "The output of a sequential circuit depends on:",
+  "options": [
+   "Clock frequency only",
+   "Present inputs only",
+   "Present inputs and past state",
+   "Power supply only"
+  ],
+  "correctAnswer": 2,
+  "explanation": "It has memory.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS147",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Memory circuits",
+  "subtopic": "",
+  "question": "Which memory needs periodic refreshing?",
+  "options": [
+   "ROM",
+   "Flash",
+   "SRAM",
+   "DRAM"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Capacitor charge leaks away.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS148",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Software development life cycle",
+  "subtopic": "",
+  "question": "Which SDLC phase produces the Software Requirements Specification?",
+  "options": [
+   "Maintenance",
+   "Coding",
+   "Testing",
+   "Requirement analysis"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The SRS records what must be built.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS149",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Waterfall model",
+  "subtopic": "",
+  "question": "The waterfall model is most suitable when:",
+  "options": [
+   "Requirements change daily",
+   "A prototype must evolve with users",
+   "No documentation is wanted",
+   "Requirements are stable and well understood"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Phases run sequentially.",
+  "difficulty": "Easy",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS150",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Spiral model",
+  "subtopic": "",
+  "question": "The distinguishing feature of the spiral model is:",
+  "options": [
+   "No planning",
+   "Testing only at the end",
+   "A single pass",
+   "Explicit risk analysis in each cycle"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Boehm’s spiral is risk driven.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS151",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Agile methodology",
+  "subtopic": "",
+  "question": "In Scrum, a fixed time-boxed iteration is called a:",
+  "options": [
+   "Spike only",
+   "Milestone gate",
+   "Baseline",
+   "Sprint"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Sprints are usually 1–4 weeks.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS152",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Requirement analysis",
+  "subtopic": "",
+  "question": "Which is a non-functional requirement?",
+  "options": [
+   "The page must load within 2 seconds",
+   "The system prints a mark sheet",
+   "Users can register",
+   "Admins can delete records"
+  ],
+  "correctAnswer": 0,
+  "explanation": "It describes a quality, not a function.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS153",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Software design",
+  "subtopic": "",
+  "question": "Good modular design aims for:",
+  "options": [
+   "Low cohesion and high coupling",
+   "Low cohesion and low coupling",
+   "High cohesion and low coupling",
+   "High cohesion and high coupling"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Modules should be focused and independent.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS154",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Software testing",
+  "subtopic": "",
+  "question": "Testing individual modules in isolation is:",
+  "options": [
+   "Unit testing",
+   "Beta testing",
+   "System testing",
+   "Acceptance testing"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The smallest testable parts.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS155",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Black-box testing",
+  "subtopic": "",
+  "question": "Boundary value analysis is a technique of:",
+  "options": [
+   "Static compilation",
+   "Code review",
+   "White-box testing",
+   "Black-box testing"
+  ],
+  "correctAnswer": 3,
+  "explanation": "It derives cases from input specifications.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS156",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "White-box testing",
+  "subtopic": "",
+  "question": "Cyclomatic complexity of a connected flow graph is:",
+  "options": [
+   "N − E + 2",
+   "E + N − 2",
+   "E − N + 2",
+   "E − N"
+  ],
+  "correctAnswer": 2,
+  "explanation": "V(G) = E − N + 2.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS157",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Software maintenance",
+  "subtopic": "",
+  "question": "Modifying software to work with a new operating system is:",
+  "options": [
+   "Perfective maintenance",
+   "Adaptive maintenance",
+   "Preventive maintenance",
+   "Corrective maintenance"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The environment changed.",
+  "difficulty": "Medium",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS158",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Software quality assurance",
+  "subtopic": "",
+  "question": "Verification answers the question:",
+  "options": [
+   "Are we building the right product?",
+   "How much does it cost?",
+   "Are we building the product right?",
+   "Who will buy it?"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Validation asks about the right product.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS159",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Internet fundamentals",
+  "subtopic": "",
+  "question": "A URL’s \"https\" part indicates the:",
+  "options": [
+   "Domain name",
+   "Protocol (scheme)",
+   "Path",
+   "Query string"
+  ],
+  "correctAnswer": 1,
+  "explanation": "It states how to access the resource.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS160",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "HTML",
+  "subtopic": "",
+  "question": "Which HTML element creates a hyperlink?",
+  "options": [
+   "<nav>",
+   "<a>",
+   "<href>",
+   "<link>"
+  ],
+  "correctAnswer": 1,
+  "explanation": "<a href=\"…\"> is the anchor.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS161",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "HTML",
+  "subtopic": "",
+  "question": "Which HTML5 input type restricts entry to a date picker?",
+  "options": [
+   "date",
+   "day",
+   "datepick",
+   "calendar"
+  ],
+  "correctAnswer": 0,
+  "explanation": "<input type=\"date\">.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS162",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "CSS",
+  "subtopic": "",
+  "question": "Which selector has the highest specificity?",
+  "options": [
+   "#header",
+   ".header",
+   "header",
+   "*"
+  ],
+  "correctAnswer": 0,
+  "explanation": "ID selectors outrank class and type selectors.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS163",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "CSS",
+  "subtopic": "",
+  "question": "In the CSS box model, the space between content and border is:",
+  "options": [
+   "Margin",
+   "Padding",
+   "Gap",
+   "Outline"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Margin lies outside the border.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS164",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "JavaScript",
+  "subtopic": "",
+  "question": "In JavaScript, typeof null evaluates to:",
+  "options": [
+   "\"null\"",
+   "\"object\"",
+   "\"number\"",
+   "\"undefined\""
+  ],
+  "correctAnswer": 1,
+  "explanation": "A long-standing language quirk.",
+  "difficulty": "Medium",
+  "questionType": "Output-based",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS165",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "DOM",
+  "subtopic": "",
+  "question": "Which method returns the first element matching a CSS selector?",
+  "options": [
+   "window.match()",
+   "document.querySelector()",
+   "document.getElementsByName()",
+   "document.write()"
+  ],
+  "correctAnswer": 1,
+  "explanation": "querySelectorAll returns all matches.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS166",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Web browsers",
+  "subtopic": "",
+  "question": "Which is a browser rendering engine?",
+  "options": [
+   "MySQL",
+   "Postfix",
+   "Blink",
+   "Apache"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Blink powers Chromium.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS167",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Client-server architecture",
+  "subtopic": "",
+  "question": "In the client-server model, the client:",
+  "options": [
+   "Initiates requests that the server answers",
+   "Always stores the central database",
+   "Manages other servers only",
+   "Never sends data"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Request–response.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS168",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "HTTP",
+  "subtopic": "",
+  "question": "HTTP status code 404 means:",
+  "options": [
+   "Internal Server Error",
+   "OK",
+   "Not Found",
+   "Forbidden"
+  ],
+  "correctAnswer": 2,
+  "explanation": "200 OK, 403 Forbidden, 500 server error.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS169",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Web applications",
+  "subtopic": "",
+  "question": "Which HTTP method is meant to retrieve a resource without changing it?",
+  "options": [
+   "DELETE",
+   "GET",
+   "PATCH",
+   "POST"
+  ],
+  "correctAnswer": 1,
+  "explanation": "GET is safe.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS170",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Web security",
+  "subtopic": "",
+  "question": "The standard defence against SQL injection is:",
+  "options": [
+   "Longer URLs",
+   "Parameterised (prepared) statements",
+   "Disabling CSS",
+   "Using GET instead of POST"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Input is never interpreted as SQL.",
+  "difficulty": "Medium",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS171",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Web security",
+  "subtopic": "",
+  "question": "Cross-site scripting (XSS) involves:",
+  "options": [
+   "Cutting a network cable",
+   "Injecting malicious script into pages viewed by other users",
+   "Overclocking a server",
+   "Guessing a Wi-Fi channel"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Escape output and use a content security policy.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS172",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Artificial Intelligence",
+  "subtopic": "",
+  "question": "The test proposed by Alan Turing evaluates a machine’s ability to:",
+  "options": [
+   "Exhibit behaviour indistinguishable from a human in conversation",
+   "Move like a robot",
+   "Compute faster than humans",
+   "Store more data"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The imitation game.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS173",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Machine Learning fundamentals",
+  "subtopic": "",
+  "question": "Learning from labelled examples is called:",
+  "options": [
+   "Rule compilation",
+   "Reinforcement learning",
+   "Supervised learning",
+   "Unsupervised learning"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Labels supervise training.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS174",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Machine Learning fundamentals",
+  "subtopic": "",
+  "question": "Grouping customers without predefined labels is an example of:",
+  "options": [
+   "Classification",
+   "Supervised ranking",
+   "Clustering",
+   "Regression"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Clustering is unsupervised.",
+  "difficulty": "Easy",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS175",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Cloud Computing",
+  "subtopic": "",
+  "question": "Providing virtual machines and storage on demand is:",
+  "options": [
+   "SaaS",
+   "On-premises licensing",
+   "PaaS",
+   "IaaS"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Infrastructure as a Service.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS176",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Internet of Things",
+  "subtopic": "",
+  "question": "Which lightweight publish/subscribe protocol is widely used in IoT?",
+  "options": [
+   "SMTP",
+   "MQTT",
+   "POP3",
+   "FTP"
+  ],
+  "correctAnswer": 1,
+  "explanation": "MQTT suits constrained devices.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS177",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Big Data",
+  "subtopic": "",
+  "question": "The original \"3 Vs\" of Big Data are:",
+  "options": [
+   "Velocity, Validity, Vendor",
+   "Volume, Velocity, Variety",
+   "Value, Vision, Vector",
+   "Volume, Virtual, Version"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Later lists add veracity and value.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS178",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Cybersecurity",
+  "subtopic": "",
+  "question": "Sending fake e-mails to trick users into revealing passwords is:",
+  "options": [
+   "Sniffing",
+   "Spoofed routing",
+   "Phishing",
+   "Defragmentation"
+  ],
+  "correctAnswer": 2,
+  "explanation": "A social engineering attack.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS179",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Blockchain fundamentals",
+  "subtopic": "",
+  "question": "Each block in a blockchain is linked to the previous one by:",
+  "options": [
+   "Its cryptographic hash",
+   "An IP address",
+   "A file name",
+   "A serial cable"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Changing a block breaks the chain.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS180",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Digital governance",
+  "subtopic": "",
+  "question": "DigiLocker is used for:",
+  "options": [
+   "Storing and sharing digital documents",
+   "Online gaming",
+   "Video editing",
+   "Compiling programs"
+  ],
+  "correctAnswer": 0,
+  "explanation": "A Government of India digital document wallet.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS181",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Computer-assisted learning",
+  "subtopic": "",
+  "question": "Software that presents small steps and gives immediate feedback follows which approach?",
+  "options": [
+   "Lecture method",
+   "Programmed instruction",
+   "Rote dictation",
+   "Unguided discovery"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Rooted in Skinner’s work.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS182",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "ICT in education",
+  "subtopic": "",
+  "question": "In the TPACK framework, the three core knowledge areas are:",
+  "options": [
+   "Technology, Pedagogy and Content",
+   "Teaching, Practice and Coding",
+   "Testing, Planning and Computing",
+   "Theory, Projects and Communication"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Mishra and Koehler extended Shulman’s PCK.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS183",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Teaching methodologies",
+  "subtopic": "",
+  "question": "A method where students learn by completing an extended real-world task is:",
+  "options": [
+   "Dictation",
+   "Drill and practice",
+   "Project-based learning",
+   "Lecture method"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Learning is organised around the project.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS184",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Teaching methodologies",
+  "subtopic": "",
+  "question": "Vygotsky’s \"Zone of Proximal Development\" refers to what a learner:",
+  "options": [
+   "Can never do",
+   "Can do with guidance but not yet alone",
+   "Already does alone",
+   "Memorises before exams"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Scaffolding targets this zone.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS185",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Teaching methodologies",
+  "subtopic": "",
+  "question": "In a flipped classroom:",
+  "options": [
+   "Teachers never prepare material",
+   "Exams replace teaching",
+   "Students teach without any preparation",
+   "Students study content beforehand and use class time for application"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Direct instruction moves outside class.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS186",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Lesson planning",
+  "subtopic": "",
+  "question": "In the Herbartian approach, which step comes first?",
+  "options": [
+   "Generalisation",
+   "Association",
+   "Application",
+   "Preparation"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Preparation, presentation, association, generalisation, application.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS187",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Learning objectives",
+  "subtopic": "",
+  "question": "In the revised Bloom’s taxonomy, the highest cognitive level is:",
+  "options": [
+   "Apply",
+   "Evaluate",
+   "Analyse",
+   "Create"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Remember → Understand → Apply → Analyse → Evaluate → Create.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS188",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Learning objectives",
+  "subtopic": "",
+  "question": "Which is a measurable learning objective?",
+  "options": [
+   "Students will enjoy the lab",
+   "Students will know computers",
+   "Students will appreciate databases",
+   "Students will write a SQL query using GROUP BY"
+  ],
+  "correctAnswer": 3,
+  "explanation": "It names an observable action.",
+  "difficulty": "Medium",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS189",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Teaching aids",
+  "subtopic": "",
+  "question": "In Edgar Dale’s Cone of Experience, which is the most concrete?",
+  "options": [
+   "Recordings",
+   "Visual symbols",
+   "Verbal symbols",
+   "Direct purposeful experience"
+  ],
+  "correctAnswer": 3,
+  "explanation": "It sits at the base of the cone.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS190",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Computer laboratory management",
+  "subtopic": "",
+  "question": "The first action on finding smoke from a lab computer is to:",
+  "options": [
+   "Cut the power and follow fire-safety procedure",
+   "Pour water on it",
+   "Keep working",
+   "Open the cabinet while powered"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Water on live equipment is dangerous.",
+  "difficulty": "Easy",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS191",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Educational technology",
+  "subtopic": "",
+  "question": "SWAYAM is:",
+  "options": [
+   "A programming language",
+   "A network protocol",
+   "An antivirus program",
+   "India’s government platform for online courses"
+  ],
+  "correctAnswer": 3,
+  "explanation": "It hosts MOOCs from school to postgraduate level.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS192",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Assessment and evaluation",
+  "subtopic": "",
+  "question": "Assessment conducted during teaching to improve learning is:",
+  "options": [
+   "Placement after course end",
+   "Formative",
+   "Norm-only",
+   "Summative"
+  ],
+  "correctAnswer": 1,
+  "explanation": "It gives feedback while learning is in progress.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS193",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Assessment and evaluation",
+  "subtopic": "",
+  "question": "A test that consistently gives similar results is said to be:",
+  "options": [
+   "Diagnostic only",
+   "Subjective",
+   "Reliable",
+   "Valid for every purpose"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Validity is about measuring the intended thing.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "CS194",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Computer Science",
+  "topic": "Digital learning resources",
+  "subtopic": "",
+  "question": "DIKSHA is primarily a:",
+  "options": [
+   "National digital infrastructure for school teachers and learners",
+   "Compiler suite",
+   "Banking application",
+   "Operating system"
+  ],
+  "correctAnswer": 0,
+  "explanation": "It offers curriculum-linked content and teacher training.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ }
+]
