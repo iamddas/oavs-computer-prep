@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OAVS Computer Prep</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f5f8b'/%3E%3Ctext x='16' y='22' font-size='15' text-anchor='middle' fill='white' font-family='sans-serif'%3ECS%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#/">OAVS Computer Prep</a>
+    <div class="switch" role="group" aria-label="Examination">
+      <button type="button" data-exam="computer-teacher">Computer Teacher</button>
+      <button type="button" data-exam="pgt-computer-science">PGT Computer Science</button>
+    </div>
+    <nav>
+      <a href="#/">Dashboard</a>
+      <a href="#/analytics">Analytics</a>
+      <a href="#/syllabus">Syllabus</a>
+      <a href="#/bookmarks">Bookmarks</a>
+      <a href="#/settings">Data</a>
+    </nav>
+  </header>
+  <main id="app" tabindex="-1"><p class="muted">Loading question bank…</p></main>
+  <dialog id="dlg"><form method="dialog"><p id="dlg-text"></p><menu><button value="cancel">Cancel</button><button value="ok" class="primary">Confirm</button></menu></form></dialog>
+  <noscript><p>This app needs JavaScript.</p></noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

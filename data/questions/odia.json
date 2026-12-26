@@ -1,0 +1,1027 @@
+[
+ {
+  "id": "OD001",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Odia grammar",
+  "subtopic": "",
+  "question": "ଓଡ଼ିଆ ଭାଷାରେ \"ବାଳକ\" ଶବ୍ଦର ସ୍ତ୍ରୀଲିଙ୍ଗ ରୂପ କ’ଣ?",
+  "options": [
+   "ବାଳିକା",
+   "ବାଳକା",
+   "ବାଳା ପୁଅ",
+   "ବାଳକୀ"
+  ],
+  "correctAnswer": 0,
+  "explanation": "ବାଳକ (ପୁଂଲିଙ୍ଗ) – ବାଳିକା (ସ୍ତ୍ରୀଲିଙ୍ଗ)।",
+  "difficulty": "Easy",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD002",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Odia grammar",
+  "subtopic": "",
+  "question": "\"ପିଲାଟି ଖେଳୁଛି\" ବାକ୍ୟରେ କ୍ରିୟାପଦ କେଉଁଟି?",
+  "options": [
+   "ପିଲାଟି",
+   "ଟି",
+   "ଖେଳୁଛି",
+   "ପିଲା"
+  ],
+  "correctAnswer": 2,
+  "explanation": "କାର୍ଯ୍ୟ ବୁଝାଉଥିବା ପଦ କ୍ରିୟା।",
+  "difficulty": "Easy",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD003",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Odia grammar",
+  "subtopic": "",
+  "question": "ବ୍ୟକ୍ତି, ସ୍ଥାନ ବା ବସ୍ତୁର ନାମକୁ କ’ଣ କୁହାଯାଏ?",
+  "options": [
+   "ସର୍ବନାମ",
+   "ବିଶେଷଣ",
+   "ଅବ୍ୟୟ",
+   "ବିଶେଷ୍ୟ"
+  ],
+  "correctAnswer": 3,
+  "explanation": "ନାମବାଚକ ପଦ ହେଉଛି ବିଶେଷ୍ୟ।",
+  "difficulty": "Easy",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD004",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Odia grammar",
+  "subtopic": "",
+  "question": "ବିଶେଷ୍ୟ ପରିବର୍ତ୍ତେ ବ୍ୟବହୃତ ପଦକୁ କ’ଣ କହନ୍ତି?",
+  "options": [
+   "ସର୍ବନାମ",
+   "ସମାସ",
+   "କ୍ରିୟା",
+   "ବିଶେଷଣ"
+  ],
+  "correctAnswer": 0,
+  "explanation": "ଯଥା: ସେ, ମୁଁ, ତୁମେ।",
+  "difficulty": "Easy",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD005",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Odia grammar",
+  "subtopic": "",
+  "question": "ବିଶେଷ୍ୟର ଗୁଣ ବା ଅବସ୍ଥା ବୁଝାଉଥିବା ପଦ କ’ଣ?",
+  "options": [
+   "ବିଶେଷଣ",
+   "ସର୍ବନାମ",
+   "କାରକ",
+   "କ୍ରିୟା"
+  ],
+  "correctAnswer": 0,
+  "explanation": "ଯଥା: ସୁନ୍ଦର ଫୁଲ।",
+  "difficulty": "Easy",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD006",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Odia grammar",
+  "subtopic": "",
+  "question": "\"ବିଦ୍ୟାଳୟ\" ଶବ୍ଦର ସନ୍ଧି ବିଚ୍ଛେଦ କ’ଣ?",
+  "options": [
+   "ବିଦ + ଆଳୟ",
+   "ବିଦ୍ୟା + ଆଳୟ",
+   "ବିଦ୍ୟା + ଳୟ",
+   "ବିଦ୍ୟ + ଆଳୟ"
+  ],
+  "correctAnswer": 1,
+  "explanation": "ଆ + ଆ = ଆ (ଦୀର୍ଘ ସନ୍ଧି)।",
+  "difficulty": "Medium",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD007",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Odia grammar",
+  "subtopic": "",
+  "question": "\"ହିମାଳୟ\" ଶବ୍ଦର ସନ୍ଧି ବିଚ୍ଛେଦ କ’ଣ?",
+  "options": [
+   "ହି + ମାଳୟ",
+   "ହିମା + ଳୟ",
+   "ହିମ + ଆଳୟ",
+   "ହିମ + ଳୟ"
+  ],
+  "correctAnswer": 2,
+  "explanation": "ଅ + ଆ = ଆ।",
+  "difficulty": "Medium",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD008",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Odia grammar",
+  "subtopic": "",
+  "question": "\"ସୂର୍ଯ୍ୟୋଦୟ\" ଶବ୍ଦର ସନ୍ଧି ବିଚ୍ଛେଦ କ’ଣ?",
+  "options": [
+   "ସୂର + ଯୋଦୟ",
+   "ସୂର୍ଯ୍ୟ + ଓଦୟ",
+   "ସୂର୍ଯ୍ୟ + ଉଦୟ",
+   "ସୂର୍ଯ୍ୟୋ + ଦୟ"
+  ],
+  "correctAnswer": 2,
+  "explanation": "ଅ + ଉ = ଓ (ଗୁଣ ସନ୍ଧି)।",
+  "difficulty": "Medium",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD009",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Vocabulary",
+  "subtopic": "",
+  "question": "\"ଜଳଜ\" ଶବ୍ଦର ଅର୍ଥ କ’ଣ?",
+  "options": [
+   "ପଦ୍ମ",
+   "ମାଟି",
+   "ସମୁଦ୍ର",
+   "ମେଘ"
+  ],
+  "correctAnswer": 0,
+  "explanation": "ଜଳରେ ଜନ୍ମ – ପଦ୍ମ।",
+  "difficulty": "Medium",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD010",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Vocabulary",
+  "subtopic": "",
+  "question": "\"ଜଳଦ\" ଶବ୍ଦର ଅର୍ଥ କ’ଣ?",
+  "options": [
+   "ମେଘ",
+   "ପଦ୍ମ",
+   "ସମୁଦ୍ର",
+   "ନଦୀ"
+  ],
+  "correctAnswer": 0,
+  "explanation": "ଜଳ ଦେଉଥିବା – ମେଘ।",
+  "difficulty": "Medium",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD011",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Vocabulary",
+  "subtopic": "",
+  "question": "\"ଜଳଧି\" ଶବ୍ଦର ଅର୍ଥ କ’ଣ?",
+  "options": [
+   "ପଦ୍ମ",
+   "ମେଘ",
+   "ସମୁଦ୍ର",
+   "କୂଅ"
+  ],
+  "correctAnswer": 2,
+  "explanation": "ଜଳକୁ ଧାରଣ କରୁଥିବା – ସମୁଦ୍ର।",
+  "difficulty": "Medium",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD012",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Synonyms",
+  "subtopic": "",
+  "question": "\"ସୂର୍ଯ୍ୟ\" ର ସମାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
+  "options": [
+   "ପବନ",
+   "ଅବନୀ",
+   "ଶଶୀ",
+   "ରବି"
+  ],
+  "correctAnswer": 3,
+  "explanation": "ରବି, ଭାନୁ, ଦିବାକର – ସୂର୍ଯ୍ୟ।",
+  "difficulty": "Easy",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD013",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Synonyms",
+  "subtopic": "",
+  "question": "\"ଚନ୍ଦ୍ର\" ର ସମାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
+  "options": [
+   "ଶଶୀ",
+   "ସରିତ",
+   "ଦିନକର",
+   "ଅନଳ"
+  ],
+  "correctAnswer": 0,
+  "explanation": "ଶଶୀ, ଇନ୍ଦୁ, ସୁଧାକର – ଚନ୍ଦ୍ର।",
+  "difficulty": "Easy",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD014",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Synonyms",
+  "subtopic": "",
+  "question": "\"ପୃଥିବୀ\" ର ସମାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
+  "options": [
+   "ଅନିଳ",
+   "ଅବନୀ",
+   "ଅନଳ",
+   "ଅମ୍ବର"
+  ],
+  "correctAnswer": 1,
+  "explanation": "ଅବନୀ, ଧରା, ବସୁଧା – ପୃଥିବୀ।",
+  "difficulty": "Easy",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD015",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Synonyms",
+  "subtopic": "",
+  "question": "\"ଅଗ୍ନି\" ର ସମାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
+  "options": [
+   "ଗଗନ",
+   "ଅନଳ",
+   "ସଲିଳ",
+   "ଅନିଳ"
+  ],
+  "correctAnswer": 1,
+  "explanation": "ଅନଳ = ଅଗ୍ନି; ଅନିଳ = ପବନ।",
+  "difficulty": "Medium",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD016",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Synonyms",
+  "subtopic": "",
+  "question": "\"ପବନ\" ର ସମାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
+  "options": [
+   "ଅନଳ",
+   "ଭୂଧର",
+   "ଅନିଳ",
+   "ନୀର"
+  ],
+  "correctAnswer": 2,
+  "explanation": "ଅନିଳ, ସମୀର – ପବନ।",
+  "difficulty": "Medium",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD017",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Synonyms",
+  "subtopic": "",
+  "question": "\"ଜଳ\" ର ସମାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
+  "options": [
+   "ତରୁ",
+   "ସଲିଳ",
+   "ଅମ୍ବର",
+   "ଅନଳ"
+  ],
+  "correctAnswer": 1,
+  "explanation": "ସଲିଳ, ନୀର, ବାରି – ଜଳ।",
+  "difficulty": "Easy",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD018",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Synonyms",
+  "subtopic": "",
+  "question": "\"ଆକାଶ\" ର ସମାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
+  "options": [
+   "କାନନ",
+   "ଗଗନ",
+   "ଅଚଳ",
+   "ସରିତ"
+  ],
+  "correctAnswer": 1,
+  "explanation": "ଗଗନ, ଅମ୍ବର, ନଭ – ଆକାଶ।",
+  "difficulty": "Easy",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD019",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Antonyms",
+  "subtopic": "",
+  "question": "\"ଆଲୋକ\" ର ବିପରୀତ ଶବ୍ଦ କ’ଣ?",
+  "options": [
+   "ପ୍ରକାଶ",
+   "ଜ୍ୟୋତି",
+   "ଅନ୍ଧକାର",
+   "କିରଣ"
+  ],
+  "correctAnswer": 2,
+  "explanation": "ଆଲୋକ × ଅନ୍ଧକାର।",
+  "difficulty": "Easy",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD020",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Antonyms",
+  "subtopic": "",
+  "question": "\"ଉନ୍ନତି\" ର ବିପରୀତ ଶବ୍ଦ କ’ଣ?",
+  "options": [
+   "ଅବନତି",
+   "ସମୃଦ୍ଧି",
+   "ପ୍ରଗତି",
+   "ବିକାଶ"
+  ],
+  "correctAnswer": 0,
+  "explanation": "ଉନ୍ନତି × ଅବନତି।",
+  "difficulty": "Easy",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD021",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Antonyms",
+  "subtopic": "",
+  "question": "\"ଆୟ\" ର ବିପରୀତ ଶବ୍ଦ କ’ଣ?",
+  "options": [
+   "ଧନ",
+   "ବ୍ୟୟ",
+   "ଲାଭ",
+   "ସଞ୍ଚୟ"
+  ],
+  "correctAnswer": 1,
+  "explanation": "ଆୟ × ବ୍ୟୟ।",
+  "difficulty": "Easy",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD022",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Antonyms",
+  "subtopic": "",
+  "question": "\"ଅମୃତ\" ର ବିପରୀତ ଶବ୍ଦ କ’ଣ?",
+  "options": [
+   "କ୍ଷୀର",
+   "ବିଷ",
+   "ସୁଧା",
+   "ମଧୁ"
+  ],
+  "correctAnswer": 1,
+  "explanation": "ଅମୃତ × ବିଷ।",
+  "difficulty": "Easy",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD023",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Antonyms",
+  "subtopic": "",
+  "question": "\"ପ୍ରାଚୀନ\" ର ବିପରୀତ ଶବ୍ଦ କ’ଣ?",
+  "options": [
+   "ପୁରାତନ",
+   "ନବୀନ",
+   "ଅତୀତ",
+   "ବୃଦ୍ଧ"
+  ],
+  "correctAnswer": 1,
+  "explanation": "ପ୍ରାଚୀନ × ନବୀନ (ଆଧୁନିକ)।",
+  "difficulty": "Easy",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD024",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Antonyms",
+  "subtopic": "",
+  "question": "\"କୃତଜ୍ଞ\" ର ବିପରୀତ ଶବ୍ଦ କ’ଣ?",
+  "options": [
+   "କୃତଘ୍ନ",
+   "ଅଜ୍ଞ",
+   "ବିଜ୍ଞ",
+   "ଉପକାରୀ"
+  ],
+  "correctAnswer": 0,
+  "explanation": "ଉପକାର ଭୁଲୁଥିବା ବ୍ୟକ୍ତି କୃତଘ୍ନ।",
+  "difficulty": "Medium",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD025",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Spelling",
+  "subtopic": "",
+  "question": "ଶୁଦ୍ଧ ବନାନଟି ବାଛନ୍ତୁ।",
+  "options": [
+   "ପରିକ୍ଷା",
+   "ପରୀକ୍ଷା",
+   "ପରୀକ୍ଶା",
+   "ପରିକ୍ଷ୍ୟା"
+  ],
+  "correctAnswer": 1,
+  "explanation": "ଶୁଦ୍ଧ: ପରୀକ୍ଷା।",
+  "difficulty": "Easy",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD026",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Spelling",
+  "subtopic": "",
+  "question": "ଶୁଦ୍ଧ ବନାନଟି ବାଛନ୍ତୁ।",
+  "options": [
+   "ଆଶୀର୍ବାଦ",
+   "ଆର୍ଶୀବାଦ",
+   "ଆଶୀରବାଦ",
+   "ଆଶିର୍ବାଦ"
+  ],
+  "correctAnswer": 0,
+  "explanation": "ଶୁଦ୍ଧ: ଆଶୀର୍ବାଦ।",
+  "difficulty": "Medium",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD027",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Spelling",
+  "subtopic": "",
+  "question": "ଶୁଦ୍ଧ ବନାନଟି ବାଛନ୍ତୁ।",
+  "options": [
+   "ସାରୀରିକ",
+   "ଶାରିରିକ",
+   "ଶାରୀରିକ",
+   "ଶାରିରୀକ"
+  ],
+  "correctAnswer": 2,
+  "explanation": "ଶୁଦ୍ଧ: ଶାରୀରିକ।",
+  "difficulty": "Medium",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD028",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Spelling",
+  "subtopic": "",
+  "question": "ଶୁଦ୍ଧ ବନାନଟି ବାଛନ୍ତୁ।",
+  "options": [
+   "ଉଜ୍ଜଳ୍ୱ",
+   "ଊଜ୍ଜ୍ୱଳ",
+   "ଉଜ୍ଜ୍ୱଳ",
+   "ଉଜ୍ୱଳ"
+  ],
+  "correctAnswer": 2,
+  "explanation": "ଶୁଦ୍ଧ: ଉଜ୍ଜ୍ୱଳ।",
+  "difficulty": "Hard",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD029",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Idioms",
+  "subtopic": "",
+  "question": "\"ଆକାଶ କୁସୁମ\" ରୂଢ଼ିର ଅର୍ଥ କ’ଣ?",
+  "options": [
+   "ସୁନ୍ଦର ଫୁଲ",
+   "ଉଚ୍ଚ ଗଛ",
+   "ଅସମ୍ଭବ କଳ୍ପନା",
+   "ବର୍ଷା"
+  ],
+  "correctAnswer": 2,
+  "explanation": "ଆକାଶରେ ଫୁଲ ଫୁଟେ ନାହିଁ।",
+  "difficulty": "Easy",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD030",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Idioms",
+  "subtopic": "",
+  "question": "\"ଗୋବର ଗଣେଶ\" ର ଅର୍ଥ କ’ଣ?",
+  "options": [
+   "ଧନୀ ବ୍ୟକ୍ତି",
+   "ପୂଜକ",
+   "ଜ୍ଞାନୀ ବ୍ୟକ୍ତି",
+   "ନିର୍ବୋଧ ବା ଅକର୍ମା ବ୍ୟକ୍ତି"
+  ],
+  "correctAnswer": 3,
+  "explanation": "ବୁଦ୍ଧିହୀନ ବ୍ୟକ୍ତି।",
+  "difficulty": "Easy",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD031",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Idioms",
+  "subtopic": "",
+  "question": "\"ଅନ୍ଧର ଲଉଡ଼ି\" ର ଅର୍ଥ କ’ଣ?",
+  "options": [
+   "ଶାସ୍ତି",
+   "ଏକମାତ୍ର ଭରସା",
+   "ଅଦରକାରୀ ବସ୍ତୁ",
+   "ଭାରି ବୋଝ"
+  ],
+  "correctAnswer": 1,
+  "explanation": "ଅସହାୟର ଏକମାତ୍ର ସାହାରା।",
+  "difficulty": "Easy",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD032",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Idioms",
+  "subtopic": "",
+  "question": "\"କାନ ଭାରି କରିବା\" ର ଅର୍ଥ କ’ଣ?",
+  "options": [
+   "ଗହଣା ପିନ୍ଧିବା",
+   "ଶୁଣି ନ ପାରିବା",
+   "ପ୍ରଶଂସା କରିବା",
+   "କାହା ବିରୁଦ୍ଧରେ କହି ମନ ବିଷାଇବା"
+  ],
+  "correctAnswer": 3,
+  "explanation": "ଚୁଗୁଲି କରି ପ୍ରଭାବିତ କରିବା।",
+  "difficulty": "Medium",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD033",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Sentence correction",
+  "subtopic": "",
+  "question": "ଶୁଦ୍ଧ ବାକ୍ୟଟି ବାଛନ୍ତୁ।",
+  "options": [
+   "ମୁଁ ବିଦ୍ୟାଳୟକୁ ଯାଉଛନ୍ତି।",
+   "ମୁଁ ବିଦ୍ୟାଳୟକୁ ଯାଉଛ।",
+   "ମୁଁ ବିଦ୍ୟାଳୟକୁ ଯାଉଛି।",
+   "ମୁଁ ବିଦ୍ୟାଳୟକୁ ଯାଉଛୁ।"
+  ],
+  "correctAnswer": 2,
+  "explanation": "\"ମୁଁ\" ସହ \"ଯାଉଛି\"।",
+  "difficulty": "Easy",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD034",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Sentence correction",
+  "subtopic": "",
+  "question": "ଶୁଦ୍ଧ ବାକ୍ୟଟି ବାଛନ୍ତୁ।",
+  "options": [
+   "ପିଲାମାନେ ପଡ଼ିଆରେ ଖେଳୁଛୁ।",
+   "ପିଲାମାନେ ପଡ଼ିଆରେ ଖେଳୁଛୁଁ।",
+   "ପିଲାମାନେ ପଡ଼ିଆରେ ଖେଳୁଛି।",
+   "ପିଲାମାନେ ପଡ଼ିଆରେ ଖେଳୁଛନ୍ତି।"
+  ],
+  "correctAnswer": 3,
+  "explanation": "ବହୁବଚନ କର୍ତ୍ତା ସହ \"ଖେଳୁଛନ୍ତି\"।",
+  "difficulty": "Easy",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD035",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "One-word substitution",
+  "subtopic": "",
+  "question": "\"ଯାହାର ଶତ୍ରୁ ଜନ୍ମି ନାହିଁ\" – ଏକ ପଦରେ:",
+  "options": [
+   "ଅପରାଜିତ",
+   "ନିର୍ଭୀକ",
+   "ଶତ୍ରୁଘ୍ନ",
+   "ଅଜାତଶତ୍ରୁ"
+  ],
+  "correctAnswer": 3,
+  "explanation": "ଅଜାତଶତ୍ରୁ।",
+  "difficulty": "Medium",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD036",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "One-word substitution",
+  "subtopic": "",
+  "question": "\"ଯାହା ଜଣା ନାହିଁ\" – ଏକ ପଦରେ:",
+  "options": [
+   "ଅସାଧ୍ୟ",
+   "ଅଜ୍ଞାତ",
+   "ଅଜ୍ଞ",
+   "ଅଦୃଶ୍ୟ"
+  ],
+  "correctAnswer": 1,
+  "explanation": "ଅଜ୍ଞାତ = ଜଣା ନ ଥିବା; ଅଜ୍ଞ = ଜ୍ଞାନହୀନ।",
+  "difficulty": "Medium",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD037",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "One-word substitution",
+  "subtopic": "",
+  "question": "\"ଯେ ଈଶ୍ୱରଙ୍କୁ ବିଶ୍ୱାସ କରେ\" – ଏକ ପଦରେ:",
+  "options": [
+   "ତାର୍କିକ",
+   "ଭକ୍ଷକ",
+   "ନାସ୍ତିକ",
+   "ଆସ୍ତିକ"
+  ],
+  "correctAnswer": 3,
+  "explanation": "ଆସ୍ତିକ × ନାସ୍ତିକ।",
+  "difficulty": "Easy",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD038",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Grammar usage",
+  "subtopic": "",
+  "question": "\"ରାମ ___ ପୁସ୍ତକ ପଢ଼େ।\" ଠିକ୍ ପଦ ବାଛନ୍ତୁ।",
+  "options": [
+   "ଏକମାନେ",
+   "ଅନେକଟି",
+   "ସମସ୍ତଟି",
+   "ଏକ"
+  ],
+  "correctAnswer": 3,
+  "explanation": "ଏକବଚନ ପୁସ୍ତକ ପାଇଁ \"ଏକ\"।",
+  "difficulty": "Easy",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD039",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Grammar usage",
+  "subtopic": "",
+  "question": "\"ଗଛ ___ ପତ୍ର ପଡ଼ୁଛି।\" ଠିକ୍ ବିଭକ୍ତି ବାଛନ୍ତୁ।",
+  "options": [
+   "ରୁ",
+   "ପାଇଁ",
+   "କୁ",
+   "ଦ୍ୱାରା"
+  ],
+  "correctAnswer": 0,
+  "explanation": "ଅପାଦାନ କାରକରେ \"ରୁ\"।",
+  "difficulty": "Easy",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD040",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Language comprehension",
+  "subtopic": "",
+  "question": "\"ପରିଶ୍ରମ ହିଁ ସଫଳତାର ଚାବିକାଠି।\" ଏହି ବାକ୍ୟର ମୂଳ ଭାବ କ’ଣ?",
+  "options": [
+   "ସଫଳତା ଅସମ୍ଭବ",
+   "ଚାବି ହଜାଇବା ଉଚିତ ନୁହେଁ",
+   "ପରିଶ୍ରମ ଦ୍ୱାରା ସଫଳତା ମିଳେ",
+   "ଭାଗ୍ୟ ହିଁ ସବୁ"
+  ],
+  "correctAnswer": 2,
+  "explanation": "ପରିଶ୍ରମର ମହତ୍ତ୍ୱ।",
+  "difficulty": "Easy",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ },
+ {
+  "id": "OD041",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Odia",
+  "topic": "Language comprehension",
+  "subtopic": "",
+  "question": "\"ବୁନ୍ଦା ବୁନ୍ଦା ପାଣିରେ ସାଗର ଭରେ।\" ଏହାର ଶିକ୍ଷା କ’ଣ?",
+  "options": [
+   "ପାଣି ନଷ୍ଟ କରିବା ଭଲ",
+   "ସାଗରରେ ପାଣି କମ୍",
+   "ଅଳ୍ପ ଅଳ୍ପ ସଞ୍ଚୟରୁ ବଡ଼ ଫଳ ମିଳେ",
+   "ବର୍ଷା କ୍ଷତିକାରକ"
+  ],
+  "correctAnswer": 2,
+  "explanation": "କ୍ରମାଗତ ଛୋଟ ପ୍ରୟାସର ମୂଲ୍ୟ।",
+  "difficulty": "Easy",
+  "questionType": "Application",
+  "sourceType": "Model Question",
+  "sourceUrl": "",
+  "year": null,
+  "verified": true
+ }
+]

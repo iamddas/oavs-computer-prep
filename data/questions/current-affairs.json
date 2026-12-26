@@ -1,0 +1,1109 @@
+[
+ {
+  "id": "CA001",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Odisha",
+  "subtopic": "GI Tags",
+  "question": "Which traditional sweet associated with Bhadrak received a Geographical Indication (GI) tag in December 2026?",
+  "options": [
+   "Chhena Jhili",
+   "Arisa Pitha",
+   "Palua Ladu",
+   "Chhena Poda"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Bhadrak Palua Ladu, made with arrowroot powder (palua) and semolina, received a GI tag.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "GKToday",
+  "sourceUrl": "https://www.gktoday.in/bhadrak-palua-ladu-receives-geographical-indication-tag/",
+  "publishedDate": "2026-12-24",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA002",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Odisha",
+  "subtopic": "Infrastructure",
+  "question": "The two Odisha railway line projects worth Rs 11,220 crore approved by the Cabinet Committee on Economic Affairs in December 2026 include a corridor giving first-mile connectivity to coal blocks of which coalfield?",
+  "options": [
+   "Talcher",
+   "Jharia",
+   "Korba",
+   "Raniganj"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The Budhapank-Luburi outer corridor connects 21 coal blocks in the Talcher Coalfields.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "GKToday",
+  "sourceUrl": "https://www.gktoday.in/cabinet-approves-two-odisha-railway-projects-worth-%e2%82%b911220-crore/",
+  "publishedDate": "2026-12-24",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA003",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Odisha",
+  "subtopic": "Environment",
+  "question": "The Rs 1,573.25-crore project approved in December 2026 to restore seawater inflow into Chilika Lake was prepared by the Chilika Development Authority along with which institute?",
+  "options": [
+   "IIT Kharagpur",
+   "IIT Bhubaneswar",
+   "NIT Rourkela",
+   "IIT Madras"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The five-year plan was prepared by the Chilika Development Authority and IIT Madras and proposes a new sea mouth at Sipakuda.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "GKToday",
+  "sourceUrl": "https://www.gktoday.in/odisha-approves-%e2%82%b91573-25-crore-chilika-lake-restoration-project/",
+  "publishedDate": "2026-12-18",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA004",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Odisha",
+  "subtopic": "Agriculture and Industry",
+  "question": "Odisha's first commercial snail-farming and mucin-extraction unit, reported in December 2026, is located near Jeypore in which district?",
+  "options": [
+   "Rayagada",
+   "Koraput",
+   "Nabarangpur",
+   "Malkangiri"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The unit is at Bhatta Chhinchi near Jeypore in Koraput district; snail mucin is used in skincare products.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "GKToday",
+  "sourceUrl": "https://www.gktoday.in/odishas-first-commercial-snail-mucin-unit-established-in-koraput/",
+  "publishedDate": "2026-12-23",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA005",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Odisha",
+  "subtopic": "Investment",
+  "question": "In December 2026 the Odisha government approved 37 investment proposals worth approximately how much?",
+  "options": [
+   "Rs 48,614 crore",
+   "Rs 84,614 crore",
+   "Rs 1,24,614 crore",
+   "Rs 24,614 crore"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The 37 proposals are worth Rs 84,614 crore and are expected to create about 39,095 jobs in 15 districts.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "GKToday",
+  "sourceUrl": "https://www.gktoday.in/odisha-approves-37-investment-proposals-worth-%e2%82%b984614-crore/",
+  "publishedDate": "2026-12-23",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA006",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Odisha",
+  "subtopic": "Ports",
+  "question": "In December 2026, which port announced a maximum permissible vessel draft of 18.2 metres at two of its berths, reported as the highest among India's major ports?",
+  "options": [
+   "Visakhapatnam Port",
+   "Kamarajar Port",
+   "Haldia Dock Complex",
+   "Paradip Port"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Paradip Port Authority declared the 18.2 m draft at two berths on 16 December 2026.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "GKToday",
+  "sourceUrl": "https://www.gktoday.in/paradip-port-declares-indias-highest-vessel-draft-among-major-ports/",
+  "publishedDate": "2026-12-17",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA007",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Odisha",
+  "subtopic": "Art and Culture",
+  "question": "Droupadi Gedi of Balasore district, in the news in December 2026, became the first woman to receive the National Handicrafts Award in which craft?",
+  "options": [
+   "Stone sculpting",
+   "Pattachitra painting",
+   "Silver filigree",
+   "Applique work"
+  ],
+  "correctAnswer": 0,
+  "explanation": "She received the National Handicrafts Award 2025 for stone sculpting from President Droupadi Murmu.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "GKToday",
+  "sourceUrl": "https://www.gktoday.in/droupadi-gedi-becomes-first-woman-to-receive-national-handicrafts-award-for-stone-sculpting/",
+  "publishedDate": "2026-12-17",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA008",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Odisha",
+  "subtopic": "Economy",
+  "question": "At Vikash Manthan 2.0 in December 2026, Odisha set the target of becoming a USD 500 billion economy by which year?",
+  "options": [
+   "2030",
+   "2040",
+   "2036",
+   "2047"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The roadmap targets a USD 500 billion economy by 2036 and USD 1.5 trillion by 2047.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "GKToday",
+  "sourceUrl": "https://www.gktoday.in/odisha-presents-six-point-development-roadmap-and-targets-a-500-billion-economy-by-2036/",
+  "publishedDate": "2026-12-12",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA009",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Odisha",
+  "subtopic": "Biodiversity",
+  "question": "Three new marine polychaete species off the Odisha coast, announced in December 2026, were identified by the Zoological Survey of India's Estuarine Biology Regional Centre located at:",
+  "options": [
+   "Paradip",
+   "Chandipur",
+   "Puri",
+   "Gopalpur"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Researchers at ZSI's Gopalpur centre described three new species of the family Nereididae (ragworms).",
+  "difficulty": "Hard",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "GKToday",
+  "sourceUrl": "https://www.gktoday.in/zsi-identifies-three-new-polychaete-species-off-odisha/",
+  "publishedDate": "2026-12-14",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA010",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Odisha",
+  "subtopic": "Festivals",
+  "question": "The district-level celebration of the 29th 'Parab' festival opened in December 2026 in which town?",
+  "options": [
+   "Baripada",
+   "Phulbani",
+   "Koraput",
+   "Keonjhar"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The five-day district-level Parab was inaugurated in Koraput town on 18 December 2026.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "GKToday",
+  "sourceUrl": "https://www.gktoday.in/parab-2026-tribal-festival-begins-in-koraput/",
+  "publishedDate": "2026-12-19",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA011",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Odisha",
+  "subtopic": "School Education",
+  "question": "The NIPUN App launched by Chief Minister Mohan Charan Majhi in November 2026 is mainly meant to strengthen:",
+  "options": [
+   "Coaching of college students for civil services",
+   "Foundational literacy and numeracy of primary school students",
+   "Online admission to degree colleges",
+   "Vocational training of school dropouts"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The free Android app supports the Nipun Odisha mission for reading, writing and numeracy by the end of Class III.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "GKToday",
+  "sourceUrl": "https://www.gktoday.in/odisha-launches-nipun-app-for-foundational-learning/",
+  "publishedDate": "2026-11-14",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA012",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Odisha",
+  "subtopic": "School Education",
+  "question": "The 'Gyanodaya - Shiksha Ru Samruddhi' scheme approved by the Odisha Cabinet in July 2026 primarily provides:",
+  "options": [
+   "A full waiver of admission fees in regular courses of government and government-aided institutions",
+   "Free laptops to all college students",
+   "A monthly pension to retired teachers",
+   "Free coaching for engineering and medical entrance tests"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The scheme waives admission fees from 2026-27, with an outlay of Rs 5,467.55 crore over five years.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "GKToday",
+  "sourceUrl": "https://www.gktoday.in/odisha-approves-gyanodaya-shiksha-ru-samruddhi-scheme/",
+  "publishedDate": "2026-07-01",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA013",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Odisha",
+  "subtopic": "Women Welfare",
+  "question": "The fifth instalment of the Subhadra Yojana was released by the Chief Minister in August 2026 at an event in which district?",
+  "options": [
+   "Sambalpur",
+   "Mayurbhanj",
+   "Nayagarh",
+   "Ganjam"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The instalment of over Rs 5,160 crore was released at Lathipada in Nayagarh district.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "ThePrint (PTI)",
+  "sourceUrl": "https://theprint.in/india/odisha-cm-majhi-disburses-rs-5160-crore-to-over-1-cr-women-under-subhadra-yojana/3027462/",
+  "publishedDate": "2026-08-28",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA014",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Odisha",
+  "subtopic": "Cabinet Decisions",
+  "question": "What is the three-year outlay of the Odisha Shrimp Mission, including components of the Mukhyamantri Matsyajibi Kalyan Yojana, approved in December 2026?",
+  "options": [
+   "Rs 459.5 crore",
+   "Rs 1,000 crore",
+   "Rs 231.38 crore",
+   "Rs 500 crore"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The Cabinet approved a three-year outlay of Rs 459.5 crore on 12 December 2026.",
+  "difficulty": "Hard",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "Odisha TV",
+  "sourceUrl": "https://odishatv.in/odisha/odisha-cabinet-approves-11-projects-including-energy-housing-shrimp-farming-and-water-resources-12902206",
+  "publishedDate": "2026-12-12",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA015",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Odisha",
+  "subtopic": "Cabinet Decisions",
+  "question": "The 'Sanjeevani' programme approved by the Odisha Cabinet in December 2026 is aimed at:",
+  "options": [
+   "Free cancer treatment",
+   "Modernisation of ambulance services",
+   "Revival of closed sugar mills",
+   "River rejuvenation"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Sanjeevani is a river rejuvenation programme to restore degraded waterways, covering stretches of nine rivers.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "GKToday",
+  "sourceUrl": "https://www.gktoday.in/odisha-earmarks-%e2%82%b91500-crore-for-two-river-programmes/",
+  "publishedDate": "2026-12-13",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA016",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Odisha",
+  "subtopic": "Energy",
+  "question": "The Stage-III expansion of the Ib Thermal Power Station, cleared by the Odisha Cabinet in December 2026, is in which district?",
+  "options": [
+   "Angul",
+   "Jharsuguda",
+   "Sundargarh",
+   "Kalahandi"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Two 660 MW units will raise OPGC's capacity from 1,740 MW to 3,060 MW.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "Odisha TV",
+  "sourceUrl": "https://odishatv.in/odisha/odisha-cabinet-approves-11-projects-including-energy-housing-shrimp-farming-and-water-resources-12902206",
+  "publishedDate": "2026-12-12",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA017",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Odisha",
+  "subtopic": "School Education",
+  "question": "Under a proposal approved by the Odisha Cabinet in December 2026, how many schools will receive virtual classrooms?",
+  "options": [
+   "1,370",
+   "5,370",
+   "3,570",
+   "7,350"
+  ],
+  "correctAnswer": 1,
+  "explanation": "5,370 schools will get virtual classrooms with a one-time capital grant of Rs 6.4 lakh each.",
+  "difficulty": "Hard",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "The Hans India (IANS)",
+  "sourceUrl": "https://www.thehansindia.com/news/national/odisha-cabinet-approves-five-key-proposals-1153034",
+  "publishedDate": "2026-12-18",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA018",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Odisha",
+  "subtopic": "Literature",
+  "question": "Which Odia writer received the Sahitya Akademi Fellowship at a ceremony in Bhubaneswar in September 2026?",
+  "options": [
+   "Sitakant Mahapatra",
+   "Ramakanta Rath",
+   "Paramita Satpathy",
+   "Pratibha Ray"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Pratibha Ray is reported to be the first woman writer from Odisha to receive the Fellowship.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "OrissaPOST",
+  "sourceUrl": "https://www.orissapost.com/pratibha-ray-honoured-with-sahitya-akademi-fellowship/",
+  "publishedDate": "2026-09-11",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA019",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Sports",
+  "subtopic": "Badminton",
+  "question": "Who won the women's singles title at the 88th Senior National Badminton Championships held in Bhubaneswar in December 2026?",
+  "options": [
+   "Anmol Kharb",
+   "Ashmita Chaliha",
+   "Malvika Bansod",
+   "Unnati Hooda"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Anmol Kharb of Haryana beat Ashmita Chaliha in the final.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "GKToday",
+  "sourceUrl": "https://www.gktoday.in/anmol-kharb-dhruv-negi-win-88th-senior-national-badminton-titles/",
+  "publishedDate": "2026-12-26",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA020",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Sports",
+  "subtopic": "Football",
+  "question": "Which team won the FIFA World Cup 2026 by defeating Argentina 1-0 in the final?",
+  "options": [
+   "France",
+   "Brazil",
+   "Spain",
+   "England"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Ferran Torres scored in extra time to give Spain its second men's World Cup title.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "FIFA",
+  "sourceUrl": "https://inside.fifa.com/en/news/spain-crowned-world-cup-2026-champions-new-york-new-jersey",
+  "publishedDate": "2026-07-19",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA021",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Sports",
+  "subtopic": "Asian Games",
+  "question": "How many medals did India win at the 2026 Asian Games in Aichi-Nagoya?",
+  "options": [
+   "107",
+   "72",
+   "95",
+   "85"
+  ],
+  "correctAnswer": 3,
+  "explanation": "India won 85 medals: 21 gold, 27 silver and 37 bronze.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "Business Today",
+  "sourceUrl": "https://www.businesstoday.in/sports/story/asian-games-2026-india-end-historic-campaign-with-85-medals-including-21-gold-559326-2026-10-03",
+  "publishedDate": "2026-10-03",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA022",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Sports",
+  "subtopic": "Commonwealth Games",
+  "question": "India's position and medal count at the 2026 Commonwealth Games in Glasgow were:",
+  "options": [
+   "Third, with 61 medals",
+   "Fifth, with 39 medals",
+   "Fourth, with 39 medals",
+   "Fourth, with 61 medals"
+  ],
+  "correctAnswer": 2,
+  "explanation": "India won 13 gold, 17 silver and 9 bronze medals and finished fourth.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "Business Today",
+  "sourceUrl": "https://businesstoday.in/sports/story/cwg-2026-india-finishes-fourth-with-39-medals-13-golds-how-many-more-medals-could-missing-sports-have-delivered-546769-2026-08-03",
+  "publishedDate": "2026-08-03",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA023",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Sports",
+  "subtopic": "Football Awards",
+  "question": "Who won the men's Ballon d'Or in 2026?",
+  "options": [
+   "Kylian Mbappe",
+   "Harry Kane",
+   "Lamine Yamal",
+   "Ousmane Dembele"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Harry Kane of Bayern Munich and England won the award at the London ceremony in October 2026.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "WithinNigeria",
+  "sourceUrl": "https://www.withinnigeria.com/2026/10/27/ballon-dor-winners-1956-to-2026-full-list-as-harry-kane-ends-englands-25-year-wait/?amp=1",
+  "publishedDate": "2026-10-27",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA024",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Awards",
+  "subtopic": "Nobel Prize",
+  "question": "Who was awarded the Nobel Prize in Literature 2026?",
+  "options": [
+   "Anne Carson",
+   "Can Xue",
+   "Haruki Murakami",
+   "Gerald Murnane"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Anne Carson's win was announced on 8 October 2026.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "Vajiram & Ravi",
+  "sourceUrl": "https://vajiramandravi.com/current-affairs/nobel-prize-2026/",
+  "publishedDate": "2026-12-03",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA025",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Awards",
+  "subtopic": "Nobel Prize",
+  "question": "The Nobel Peace Prize 2026 was awarded to:",
+  "options": [
+   "Antonio Guterres",
+   "Michelle Bachelet",
+   "Navi Pillay",
+   "Greta Thunberg"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Navanethem 'Navi' Pillay was honoured for efforts to promote peace and international law.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "Vajiram & Ravi",
+  "sourceUrl": "https://vajiramandravi.com/current-affairs/nobel-prize-2026/",
+  "publishedDate": "2026-12-03",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA026",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Awards",
+  "subtopic": "Literary Awards",
+  "question": "Which novel by M. John Harrison won the Booker Prize 2026?",
+  "options": [
+   "The End of Everything",
+   "Taiwan Travelogue",
+   "Orbital",
+   "Flesh"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Harrison, aged 81, became the oldest winner of the Booker Prize.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "Interaksyon (Reuters)",
+  "sourceUrl": "https://interaksyon.philstar.com/hobbies-interests/2026/11/11/321728/british-writer-john-harrison-wins-2026-booker-prize-for-the-end-of-everything/",
+  "publishedDate": "2026-11-11",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA027",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Awards",
+  "subtopic": "Cinema",
+  "question": "Who was named in September 2026 for the Dadasaheb Phalke Award for the year 2024?",
+  "options": [
+   "Mohanlal",
+   "Mithun Chakraborty",
+   "Waheeda Rehman",
+   "Anant Nag"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The veteran Kannada actor was announced for the honour, to be presented at the 72nd National Film Awards.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "The News Minute",
+  "sourceUrl": "https://www.thenewsminute.com/karnataka/kannada-cinema-veteran-anant-nag-conferred-dadasaheb-phalke-award",
+  "publishedDate": "2026-09-16",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA028",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Science and Technology",
+  "subtopic": "Nobel Prize",
+  "question": "The 2026 Nobel Prize in Physiology or Medicine was awarded for discoveries concerning:",
+  "options": [
+   "MicroRNA and gene regulation",
+   "Light-gated ion channels and optogenetics",
+   "mRNA vaccine technology",
+   "Peripheral immune tolerance"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Karl Deisseroth, Peter Hegemann and Georg Nagel shared the prize.",
+  "difficulty": "Hard",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "Vajiram & Ravi",
+  "sourceUrl": "https://vajiramandravi.com/current-affairs/nobel-prize-2026/",
+  "publishedDate": "2026-12-03",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA029",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Science and Technology",
+  "subtopic": "Space",
+  "question": "Which navigation satellite did ISRO launch aboard GSLV-F18 in October 2026?",
+  "options": [
+   "NVS-01",
+   "NVS-03",
+   "EOS-05",
+   "GSAT-N2"
+  ],
+  "correctAnswer": 1,
+  "explanation": "NVS-03, launched on 30 October 2026, restored NavIC to its minimum operational configuration.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "GKToday",
+  "sourceUrl": "https://www.gktoday.in/isro-launches-gslv-f18-with-nvs-03-navigation-satellite/",
+  "publishedDate": "2026-10-31",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA030",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Science and Technology",
+  "subtopic": "Defence",
+  "question": "KAAN, whose pre-production prototype made its first flight in December 2026, is a fighter aircraft being developed by:",
+  "options": [
+   "South Korea",
+   "Iran",
+   "Pakistan",
+   "Turkey"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Turkish Aerospace Industries is developing KAAN as a twin-engine fifth-generation fighter.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "GKToday",
+  "sourceUrl": "https://www.gktoday.in/turkeys-pre-production-kaan-fighter-completes-first-flight/",
+  "publishedDate": "2026-12-26",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA031",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Government Schemes",
+  "subtopic": "Pensioners",
+  "question": "The 'One Pensioner, One Portal' Central Sector Scheme announced in December 2026 has an outlay of about:",
+  "options": [
+   "Rs 83 crore",
+   "Rs 830 crore",
+   "Rs 183 crore",
+   "Rs 8,300 crore"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The Rs 83-crore scheme runs from 2026-27 to 2030-31.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "GKToday",
+  "sourceUrl": "https://www.gktoday.in/centre-announces-one-pensioner-one-portal-scheme/",
+  "publishedDate": "2026-12-26",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA032",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "National",
+  "subtopic": "Calendar",
+  "question": "The Rashtriya Panchang, made freely available online in 14 languages in December 2026, is brought out by the Positional Astronomy Centre under which organisation?",
+  "options": [
+   "Indian Space Research Organisation",
+   "Indian Institute of Astrophysics",
+   "India Meteorological Department",
+   "Survey of India"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The IMD's Positional Astronomy Centre in Kolkata released it online.",
+  "difficulty": "Hard",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "GKToday",
+  "sourceUrl": "https://www.gktoday.in/national-panchang-made-available-online-in-14-languages/",
+  "publishedDate": "2026-12-26",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA033",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "National",
+  "subtopic": "GI Tags",
+  "question": "Bathua mango and Malbhog rice, granted GI tags in December 2026, belong to which state?",
+  "options": [
+   "West Bengal",
+   "Assam",
+   "Uttar Pradesh",
+   "Bihar"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Bathua mango is from Samastipur and Malbhog rice is grown mainly in Bhagalpur and Banka.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "GKToday",
+  "sourceUrl": "https://www.gktoday.in/bihars-bathua-mango-and-malbhog-rice-receive-gi-tags/",
+  "publishedDate": "2026-12-26",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA034",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Banking",
+  "subtopic": "Monetary Policy",
+  "question": "In its December 2026 monetary policy, the Reserve Bank of India set the repo rate at:",
+  "options": [
+   "5.50%",
+   "5.75%",
+   "6.00%",
+   "6.50%"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The MPC raised the repo rate by 50 basis points from 5.50% to 6.00%.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "Adda247 Current Affairs",
+  "sourceUrl": "https://currentaffairs.adda247.com/rbi-hikes-repo-rate-by-50-basis-points-to-6-in-december-2026/",
+  "publishedDate": "2026-12-04",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA035",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Economy",
+  "subtopic": "Growth Projections",
+  "question": "In December 2026 the RBI revised its GDP growth forecast for FY 2026-27 to:",
+  "options": [
+   "6.5%",
+   "7.5%",
+   "7.1%",
+   "8.0%"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The RBI raised the FY27 growth forecast to 7.5%.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "Adda247 Current Affairs",
+  "sourceUrl": "https://currentaffairs.adda247.com/rbi-hikes-repo-rate-by-50-basis-points-to-6-in-december-2026/",
+  "publishedDate": "2026-12-04",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA036",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "International",
+  "subtopic": "Summits",
+  "question": "Where was the 18th BRICS Summit held in September 2026?",
+  "options": [
+   "New Delhi",
+   "Rio de Janeiro",
+   "Kazan",
+   "Johannesburg"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Leaders adopted the New Delhi Declaration at the summit hosted by India.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "Al Jazeera",
+  "sourceUrl": "https://www.aljazeera.com/news/2026/9/13/brics-summit-2026-what-are-the-key-takeaways",
+  "publishedDate": "2026-09-13",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA037",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "International",
+  "subtopic": "Climate",
+  "question": "The UN climate conference COP31, held in November 2026, was hosted at:",
+  "options": [
+   "Adelaide, Australia",
+   "Belem, Brazil",
+   "Antalya, Turkiye",
+   "Addis Ababa, Ethiopia"
+  ],
+  "correctAnswer": 2,
+  "explanation": "COP31 ended on 22 November in Antalya without adopting the proposed Antalya Pact.",
+  "difficulty": "Easy",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "Hurriyet Daily News",
+  "sourceUrl": "https://www.hurriyetdailynews.com/amp/cop31-reaches-agreement-on-36-issues-despite-final-pact-deadlock-229779",
+  "publishedDate": "2026-11-24",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA038",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Appointments",
+  "subtopic": "United Nations",
+  "question": "Whom did the UN General Assembly appoint in December 2026 as caretaker Secretary-General for January-February 2027?",
+  "options": [
+   "Catherine Pollard",
+   "Michelle Bachelet",
+   "Rebeca Grynspan",
+   "Amina Mohammed"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The Security Council had failed to agree on a nominee for a full term.",
+  "difficulty": "Hard",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "UN Meetings Coverage",
+  "sourceUrl": "https://press.un.org/en/blog/ga12821",
+  "publishedDate": "2026-12-23",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA039",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Important Days",
+  "subtopic": "Teachers",
+  "question": "The theme of World Teachers' Day 2026 marked 60 years of which instrument?",
+  "options": [
+   "UN Convention on the Rights of the Child",
+   "Universal Declaration of Human Rights",
+   "UNESCO Convention against Discrimination in Education",
+   "ILO/UNESCO Recommendation concerning the Status of Teachers"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The theme began 'Standing with Teachers: 60 Years of Protecting the Profession'.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "UNICEF",
+  "sourceUrl": "https://www.unicef.org/jordan/press-releases/joint-statement-world-teachers-day-2026",
+  "publishedDate": "2026-10-05",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA040",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Reports and Indices",
+  "subtopic": "Innovation",
+  "question": "What was India's rank in the Global Innovation Index 2026 released by WIPO?",
+  "options": [
+   "48th",
+   "38th",
+   "29th",
+   "58th"
+  ],
+  "correctAnswer": 1,
+  "explanation": "India ranked 38th of 139 economies; Switzerland was first.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "Adda247 Current Affairs",
+  "sourceUrl": "https://currentaffairs.adda247.com/global-innovation-index-2026-india-ranks-38th-switzerland-retains-top-position/",
+  "publishedDate": "2026-11-09",
+  "year": 2026,
+  "verified": true
+ },
+ {
+  "id": "CA041",
+  "exam": [
+   "computer-teacher",
+   "pgt-computer-science"
+  ],
+  "subject": "Current Affairs",
+  "topic": "Reports and Indices",
+  "subtopic": "Hunger",
+  "question": "What was India's rank in the Global Hunger Index 2026?",
+  "options": [
+   "111th of 125 countries",
+   "100th of 122 countries",
+   "105th of 127 countries",
+   "94th of 122 countries"
+  ],
+  "correctAnswer": 1,
+  "explanation": "India scored 24.1, in the 'serious' category.",
+  "difficulty": "Medium",
+  "questionType": "Conceptual",
+  "sourceType": "Current Affairs",
+  "sourceName": "Free Press Journal",
+  "sourceUrl": "https://www.freepressjournal.in/world/world-food-day-2026-india-ranks-100th-among-122-countries-in-global-hunger-index",
+  "publishedDate": "2026-10-16",
+  "year": 2026,
+  "verified": true
+ }
+]
